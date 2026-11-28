@@ -1,0 +1,39 @@
+{
+  "problems": {
+    "concatenation-of-array": {
+      "id": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Simulation"
+      ],
+      "path": "1929-concatenation-of-array",
+      "firstSolved": 1795886597000,
+      "lastSolved": 1795886597000,
+      "langs": {
+        "cpp": {
+          "hash": "8335313577a56055911bc9336d389b5c7d348757efc449e8f7e63b18866ac31b",
+          "file": "concatenation-of-array.cpp",
+          "label": "C++"
+        }
+      },
+      "submissions": [
+        {
+          "lang": "cpp",
+          "label": "C++",
+          "runtime": "1 ms",
+          "memory": "16.8 MB",
+          "runtimePct": 39.2511,
+          "memoryPct": 74.97889999999998,
+          "ts": 1795886597000,
+          "submissionId": 2205287255
+        }
+      ]
+    }
+  },
+  "activity": {
+    "2026-11-28": 1
+  }
+}
