@@ -1,21 +1,52 @@
 {
   "problems": {
     "concatenation-of-array": {
-      "id": "1929",
-      "title": "Concatenation of Array",
-      "slug": "concatenation-of-array",
       "difficulty": "Easy",
+      "firstSolved": 1795886597000,
+      "id": "1929",
+      "langs": {
+        "cpp": {
+          "file": "concatenation-of-array.cpp",
+          "hash": "8335313577a56055911bc9336d389b5c7d348757efc449e8f7e63b18866ac31b",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1795886597000,
+      "path": "1929-concatenation-of-array",
+      "slug": "concatenation-of-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "16.8 MB",
+          "memoryPct": 74.97889999999998,
+          "runtime": "1 ms",
+          "runtimePct": 39.2511,
+          "submissionId": 2205287255,
+          "ts": 1795886597000
+        }
+      ],
       "tags": [
         "Array",
         "Simulation"
       ],
-      "path": "1929-concatenation-of-array",
-      "firstSolved": 1795886597000,
-      "lastSolved": 1795886597000,
+      "title": "Concatenation of Array"
+    },
+    "shuffle-the-array": {
+      "id": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array"
+      ],
+      "path": "1470-shuffle-the-array",
+      "firstSolved": 1795887041000,
+      "lastSolved": 1795887041000,
       "langs": {
         "cpp": {
-          "hash": "8335313577a56055911bc9336d389b5c7d348757efc449e8f7e63b18866ac31b",
-          "file": "concatenation-of-array.cpp",
+          "hash": "6247dfc45d3538c6398c0c4212313167998a4373b31798eab9e0c5b4dc356d3c",
+          "file": "shuffle-the-array.cpp",
           "label": "C++"
         }
       },
@@ -23,17 +54,17 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "16.8 MB",
-          "runtimePct": 39.2511,
-          "memoryPct": 74.97889999999998,
-          "ts": 1795886597000,
-          "submissionId": 2205287255
+          "runtime": "5 ms",
+          "memory": "13.6 MB",
+          "runtimePct": 38.326899999999995,
+          "memoryPct": 15.570799999999977,
+          "ts": 1795887041000,
+          "submissionId": 2205292070
         }
       ]
     }
   },
   "activity": {
-    "2026-11-28": 1
+    "2026-11-28": 2
   }
 }
