@@ -1,5 +1,37 @@
 {
   "problems": {
+    "build-array-from-permutation": {
+      "difficulty": "Easy",
+      "firstSolved": 1796048817000,
+      "id": "1920",
+      "langs": {
+        "cpp": {
+          "file": "build-array-from-permutation.cpp",
+          "hash": "7787be8bf4371e48221cdb083673948a0654e61f71bf9ca42e7e0bfa8bb67cf9",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796048817000,
+      "path": "1920-build-array-from-permutation",
+      "slug": "build-array-from-permutation",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "20.3 MB",
+          "memoryPct": 87.8311,
+          "runtime": "1 ms",
+          "runtimePct": 42.0548,
+          "submissionId": 2206514538,
+          "ts": 1796048817000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Simulation"
+      ],
+      "title": "Build Array from Permutation"
+    },
     "concatenation-of-array": {
       "difficulty": "Easy",
       "firstSolved": 1795886597000,
@@ -159,22 +191,23 @@
       ],
       "title": "Shuffle the Array"
     },
-    "build-array-from-permutation": {
-      "id": "1920",
-      "title": "Build Array from Permutation",
-      "slug": "build-array-from-permutation",
-      "difficulty": "Easy",
+    "rotate-array": {
+      "id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Simulation"
+        "Math",
+        "Two Pointers"
       ],
-      "path": "1920-build-array-from-permutation",
-      "firstSolved": 1796048817000,
-      "lastSolved": 1796048817000,
+      "path": "0189-rotate-array",
+      "firstSolved": 1796048872000,
+      "lastSolved": 1796048872000,
       "langs": {
         "cpp": {
-          "hash": "7787be8bf4371e48221cdb083673948a0654e61f71bf9ca42e7e0bfa8bb67cf9",
-          "file": "build-array-from-permutation.cpp",
+          "hash": "01cb3068bc40af83b233ce23012e298f56839d91ff834098629b13d2943eadab",
+          "file": "rotate-array.cpp",
           "label": "C++"
         }
       },
@@ -182,12 +215,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "20.3 MB",
-          "runtimePct": 42.0548,
-          "memoryPct": 87.8311,
-          "ts": 1796048817000,
-          "submissionId": 2206514538
+          "runtime": "6 ms",
+          "memory": "263.5 MB",
+          "runtimePct": 35.566300000000005,
+          "memoryPct": 16.99630000000001,
+          "ts": 1796048872000,
+          "submissionId": 2206515137
         }
       ]
     }
@@ -195,6 +228,6 @@
   "activity": {
     "2026-11-28": 2,
     "2026-11-29": 2,
-    "2026-11-30": 2
+    "2026-11-30": 3
   }
 }
