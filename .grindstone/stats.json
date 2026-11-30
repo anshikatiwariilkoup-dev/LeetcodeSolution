@@ -64,6 +64,38 @@
       ],
       "title": "Next Permutation"
     },
+    "remove-duplicates-from-sorted-array": {
+      "difficulty": "Easy",
+      "firstSolved": 1795945463000,
+      "id": "26",
+      "langs": {
+        "cpp": {
+          "file": "remove-duplicates-from-sorted-array.cpp",
+          "hash": "5b87f5faa3d4d520bbe400926f17479008d846c869e7b6633b7ed48bce953241",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1795945463000,
+      "path": "0026-remove-duplicates-from-sorted-array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "22.7 MB",
+          "memoryPct": 29.773800000000026,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2205713088,
+          "ts": 1795945463000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Duplicates from Sorted Array"
+    },
     "shuffle-the-array": {
       "difficulty": "Easy",
       "firstSolved": 1795887041000,
@@ -95,22 +127,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "remove-duplicates-from-sorted-array": {
-      "id": "26",
-      "title": "Remove Duplicates from Sorted Array",
-      "slug": "remove-duplicates-from-sorted-array",
+    "richest-customer-wealth": {
+      "id": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
       "difficulty": "Easy",
       "tags": [
         "Array",
-        "Two Pointers"
+        "Matrix"
       ],
-      "path": "0026-remove-duplicates-from-sorted-array",
-      "firstSolved": 1795945463000,
-      "lastSolved": 1795945463000,
+      "path": "1672-richest-customer-wealth",
+      "firstSolved": 1796048572000,
+      "lastSolved": 1796048572000,
       "langs": {
         "cpp": {
-          "hash": "5b87f5faa3d4d520bbe400926f17479008d846c869e7b6633b7ed48bce953241",
-          "file": "remove-duplicates-from-sorted-array.cpp",
+          "hash": "3eee0de472ce8f31deeb9d307fa553078e8e07d4d3f6b07e03da74db5af64f3a",
+          "file": "richest-customer-wealth.cpp",
           "label": "C++"
         }
       },
@@ -119,17 +151,18 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "22.7 MB",
+          "memory": "11.4 MB",
           "runtimePct": 100,
-          "memoryPct": 29.773800000000026,
-          "ts": 1795945463000,
-          "submissionId": 2205713088
+          "memoryPct": 15.682399999999998,
+          "ts": 1796048572000,
+          "submissionId": 2206511817
         }
       ]
     }
   },
   "activity": {
     "2026-11-28": 2,
-    "2026-11-29": 2
+    "2026-11-29": 2,
+    "2026-11-30": 1
   }
 }
