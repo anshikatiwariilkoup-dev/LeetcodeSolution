@@ -160,6 +160,39 @@
       ],
       "title": "Richest Customer Wealth"
     },
+    "rotate-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1796048872000,
+      "id": "189",
+      "langs": {
+        "cpp": {
+          "file": "rotate-array.cpp",
+          "hash": "01cb3068bc40af83b233ce23012e298f56839d91ff834098629b13d2943eadab",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796048872000,
+      "path": "0189-rotate-array",
+      "slug": "rotate-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "263.5 MB",
+          "memoryPct": 16.99630000000001,
+          "runtime": "6 ms",
+          "runtimePct": 35.566300000000005,
+          "submissionId": 2206515137,
+          "ts": 1796048872000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers"
+      ],
+      "title": "Rotate Array"
+    },
     "shuffle-the-array": {
       "difficulty": "Easy",
       "firstSolved": 1795887041000,
@@ -191,23 +224,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "rotate-array": {
-      "id": "189",
-      "title": "Rotate Array",
-      "slug": "rotate-array",
-      "difficulty": "Medium",
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
       "tags": [
         "Array",
-        "Math",
         "Two Pointers"
       ],
-      "path": "0189-rotate-array",
-      "firstSolved": 1796048872000,
-      "lastSolved": 1796048872000,
+      "path": "0027-remove-element",
+      "firstSolved": 1796049226000,
+      "lastSolved": 1796049226000,
       "langs": {
         "cpp": {
-          "hash": "01cb3068bc40af83b233ce23012e298f56839d91ff834098629b13d2943eadab",
-          "file": "rotate-array.cpp",
+          "hash": "6ca68f5989ba7bd21b3b2f0e064fb3fe389d714c907e7e0a626ed4c88bd261d6",
+          "file": "remove-element.cpp",
           "label": "C++"
         }
       },
@@ -215,12 +247,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "263.5 MB",
-          "runtimePct": 35.566300000000005,
-          "memoryPct": 16.99630000000001,
-          "ts": 1796048872000,
-          "submissionId": 2206515137
+          "runtime": "0 ms",
+          "memory": "11.6 MB",
+          "runtimePct": 100,
+          "memoryPct": 65.0088,
+          "ts": 1796049226000,
+          "submissionId": 2206519043
         }
       ]
     }
@@ -228,6 +260,6 @@
   "activity": {
     "2026-11-28": 2,
     "2026-11-29": 2,
-    "2026-11-30": 3
+    "2026-11-30": 4
   }
 }
