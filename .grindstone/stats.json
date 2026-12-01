@@ -64,6 +64,37 @@
       ],
       "title": "Concatenation of Array"
     },
+    "max-consecutive-ones": {
+      "difficulty": "Easy",
+      "firstSolved": 1796133909000,
+      "id": "485",
+      "langs": {
+        "cpp": {
+          "file": "max-consecutive-ones.cpp",
+          "hash": "bc7e8b1e9798037a91c7ca469f725a08d6e9696ff80b10129be4104d266e442d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796133909000,
+      "path": "0485-max-consecutive-ones",
+      "slug": "max-consecutive-ones",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "50.2 MB",
+          "memoryPct": 22.149100000000026,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2207220971,
+          "ts": 1796133909000
+        }
+      ],
+      "tags": [
+        "Array"
+      ],
+      "title": "Max Consecutive Ones"
+    },
     "next-permutation": {
       "difficulty": "Medium",
       "firstSolved": 1795943565000,
@@ -256,21 +287,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "max-consecutive-ones": {
-      "id": "485",
-      "title": "Max Consecutive Ones",
-      "slug": "max-consecutive-ones",
+    "find-all-numbers-disappeared-in-an-array": {
+      "id": "448",
+      "title": "Find All Numbers Disappeared in an Array",
+      "slug": "find-all-numbers-disappeared-in-an-array",
       "difficulty": "Easy",
       "tags": [
-        "Array"
+        "Array",
+        "Hash Table"
       ],
-      "path": "0485-max-consecutive-ones",
-      "firstSolved": 1796133909000,
-      "lastSolved": 1796133909000,
+      "path": "0448-find-all-numbers-disappeared-in-an-array",
+      "firstSolved": 1796134571000,
+      "lastSolved": 1796134571000,
       "langs": {
         "cpp": {
-          "hash": "bc7e8b1e9798037a91c7ca469f725a08d6e9696ff80b10129be4104d266e442d",
-          "file": "max-consecutive-ones.cpp",
+          "hash": "42c6909443b310bc5d4fb2e147d5ee4bec89492b20d443b2d7dbd197ef61d958",
+          "file": "find-all-numbers-disappeared-in-an-array.cpp",
           "label": "C++"
         }
       },
@@ -278,12 +310,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "50.2 MB",
-          "runtimePct": 100,
-          "memoryPct": 22.149100000000026,
-          "ts": 1796133909000,
-          "submissionId": 2207220971
+          "runtime": "5 ms",
+          "memory": "54.7 MB",
+          "runtimePct": 54.57779999999999,
+          "memoryPct": 40.542599999999986,
+          "ts": 1796134571000,
+          "submissionId": 2207228494
         }
       ]
     }
@@ -292,6 +324,6 @@
     "2026-11-28": 2,
     "2026-11-29": 2,
     "2026-11-30": 4,
-    "2026-12-01": 1
+    "2026-12-01": 2
   }
 }
