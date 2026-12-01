@@ -128,6 +128,38 @@
       ],
       "title": "Remove Duplicates from Sorted Array"
     },
+    "remove-element": {
+      "difficulty": "Easy",
+      "firstSolved": 1796049226000,
+      "id": "27",
+      "langs": {
+        "cpp": {
+          "file": "remove-element.cpp",
+          "hash": "6ca68f5989ba7bd21b3b2f0e064fb3fe389d714c907e7e0a626ed4c88bd261d6",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796049226000,
+      "path": "0027-remove-element",
+      "slug": "remove-element",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.6 MB",
+          "memoryPct": 65.0088,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2206519043,
+          "ts": 1796049226000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Element"
+    },
     "richest-customer-wealth": {
       "difficulty": "Easy",
       "firstSolved": 1796048572000,
@@ -224,22 +256,21 @@
       ],
       "title": "Shuffle the Array"
     },
-    "remove-element": {
-      "id": "27",
-      "title": "Remove Element",
-      "slug": "remove-element",
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Two Pointers"
+        "Array"
       ],
-      "path": "0027-remove-element",
-      "firstSolved": 1796049226000,
-      "lastSolved": 1796049226000,
+      "path": "0485-max-consecutive-ones",
+      "firstSolved": 1796133909000,
+      "lastSolved": 1796133909000,
       "langs": {
         "cpp": {
-          "hash": "6ca68f5989ba7bd21b3b2f0e064fb3fe389d714c907e7e0a626ed4c88bd261d6",
-          "file": "remove-element.cpp",
+          "hash": "bc7e8b1e9798037a91c7ca469f725a08d6e9696ff80b10129be4104d266e442d",
+          "file": "max-consecutive-ones.cpp",
           "label": "C++"
         }
       },
@@ -248,11 +279,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "11.6 MB",
+          "memory": "50.2 MB",
           "runtimePct": 100,
-          "memoryPct": 65.0088,
-          "ts": 1796049226000,
-          "submissionId": 2206519043
+          "memoryPct": 22.149100000000026,
+          "ts": 1796133909000,
+          "submissionId": 2207220971
         }
       ]
     }
@@ -260,6 +291,7 @@
   "activity": {
     "2026-11-28": 2,
     "2026-11-29": 2,
-    "2026-11-30": 4
+    "2026-11-30": 4,
+    "2026-12-01": 1
   }
 }
