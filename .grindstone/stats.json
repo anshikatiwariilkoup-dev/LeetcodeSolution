@@ -288,6 +288,39 @@
       ],
       "title": "Rotate Array"
     },
+    "rotate-image": {
+      "difficulty": "Medium",
+      "firstSolved": 1796227576000,
+      "id": "48",
+      "langs": {
+        "cpp": {
+          "file": "rotate-image.cpp",
+          "hash": "7c2220de1b85583eafc73aba5698c113241e0588f97158e4fd8965f334aa361a",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796227576000,
+      "path": "0048-rotate-image",
+      "slug": "rotate-image",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10 MB",
+          "memoryPct": 94.4909,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2208036161,
+          "ts": 1796227576000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Math",
+        "Matrix"
+      ],
+      "title": "Rotate Image"
+    },
     "shuffle-the-array": {
       "difficulty": "Easy",
       "firstSolved": 1795887041000,
@@ -319,23 +352,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "rotate-image": {
-      "id": "48",
-      "title": "Rotate Image",
-      "slug": "rotate-image",
+    "product-of-array-except-self": {
+      "id": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Math",
-        "Matrix"
+        "Prefix Sum"
       ],
-      "path": "0048-rotate-image",
-      "firstSolved": 1796227576000,
-      "lastSolved": 1796227576000,
+      "path": "0238-product-of-array-except-self",
+      "firstSolved": 1796227646000,
+      "lastSolved": 1796227646000,
       "langs": {
         "cpp": {
-          "hash": "7c2220de1b85583eafc73aba5698c113241e0588f97158e4fd8965f334aa361a",
-          "file": "rotate-image.cpp",
+          "hash": "32769b9582cd7b86d52164564ab91fc3cd9673727a0d4b5ade5c7febf23287b0",
+          "file": "product-of-array-except-self.cpp",
           "label": "C++"
         }
       },
@@ -343,12 +375,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "10 MB",
-          "runtimePct": 100,
-          "memoryPct": 94.4909,
-          "ts": 1796227576000,
-          "submissionId": 2208036161
+          "runtime": "1 ms",
+          "memory": "40 MB",
+          "runtimePct": 78.6889,
+          "memoryPct": 90.29170000000002,
+          "ts": 1796227646000,
+          "submissionId": 2208037039
         }
       ]
     }
@@ -358,6 +390,6 @@
     "2026-11-29": 2,
     "2026-11-30": 4,
     "2026-12-01": 2,
-    "2026-12-02": 1
+    "2026-12-02": 2
   }
 }
