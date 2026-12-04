@@ -159,6 +159,38 @@
       ],
       "title": "Next Permutation"
     },
+    "product-of-array-except-self": {
+      "difficulty": "Medium",
+      "firstSolved": 1796227646000,
+      "id": "238",
+      "langs": {
+        "cpp": {
+          "file": "product-of-array-except-self.cpp",
+          "hash": "32769b9582cd7b86d52164564ab91fc3cd9673727a0d4b5ade5c7febf23287b0",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796227646000,
+      "path": "0238-product-of-array-except-self",
+      "slug": "product-of-array-except-self",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "40 MB",
+          "memoryPct": 90.29170000000002,
+          "runtime": "1 ms",
+          "runtimePct": 78.6889,
+          "submissionId": 2208037039,
+          "ts": 1796227646000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Product of Array Except Self"
+    },
     "remove-duplicates-from-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1795945463000,
@@ -352,22 +384,24 @@
       ],
       "title": "Shuffle the Array"
     },
-    "product-of-array-except-self": {
-      "id": "238",
-      "title": "Product of Array Except Self",
-      "slug": "product-of-array-except-self",
-      "difficulty": "Medium",
+    "linked-list-cycle": {
+      "id": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Prefix Sum"
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
       ],
-      "path": "0238-product-of-array-except-self",
-      "firstSolved": 1796227646000,
-      "lastSolved": 1796227646000,
+      "path": "0141-linked-list-cycle",
+      "firstSolved": 1796402167000,
+      "lastSolved": 1796402167000,
       "langs": {
         "cpp": {
-          "hash": "32769b9582cd7b86d52164564ab91fc3cd9673727a0d4b5ade5c7febf23287b0",
-          "file": "product-of-array-except-self.cpp",
+          "hash": "f825eb344c23e920096a9447272c65936a8345b05f20d0f5e7c336c257dddaac",
+          "file": "linked-list-cycle.cpp",
           "label": "C++"
         }
       },
@@ -375,12 +409,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "40 MB",
-          "runtimePct": 78.6889,
-          "memoryPct": 90.29170000000002,
-          "ts": 1796227646000,
-          "submissionId": 2208037039
+          "runtime": "15 ms",
+          "memory": "14.9 MB",
+          "runtimePct": 7.517299999999992,
+          "memoryPct": 5.118999999999973,
+          "ts": 1796402167000,
+          "submissionId": 2209473356
         }
       ]
     }
@@ -390,6 +424,7 @@
     "2026-11-29": 2,
     "2026-11-30": 4,
     "2026-12-01": 2,
-    "2026-12-02": 2
+    "2026-12-02": 2,
+    "2026-12-04": 1
   }
 }
