@@ -96,6 +96,40 @@
       ],
       "title": "Find All Numbers Disappeared in an Array"
     },
+    "linked-list-cycle": {
+      "difficulty": "Easy",
+      "firstSolved": 1796402167000,
+      "id": "141",
+      "langs": {
+        "cpp": {
+          "file": "linked-list-cycle.cpp",
+          "hash": "f825eb344c23e920096a9447272c65936a8345b05f20d0f5e7c336c257dddaac",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796402167000,
+      "path": "0141-linked-list-cycle",
+      "slug": "linked-list-cycle",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14.9 MB",
+          "memoryPct": 5.118999999999973,
+          "runtime": "15 ms",
+          "runtimePct": 7.517299999999992,
+          "submissionId": 2209473356,
+          "ts": 1796402167000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "title": "Linked List Cycle"
+    },
     "max-consecutive-ones": {
       "difficulty": "Easy",
       "firstSolved": 1796133909000,
@@ -384,37 +418,34 @@
       ],
       "title": "Shuffle the Array"
     },
-    "linked-list-cycle": {
-      "id": "141",
-      "title": "Linked List Cycle",
-      "slug": "linked-list-cycle",
+    "delete-duplicate-emails": {
+      "id": "196",
+      "title": "Delete Duplicate Emails",
+      "slug": "delete-duplicate-emails",
       "difficulty": "Easy",
       "tags": [
-        "Hash Table",
-        "Linked List",
-        "Two Pointers",
-        "Floyd's Cycle Finding Algorithm"
+        "Database"
       ],
-      "path": "0141-linked-list-cycle",
-      "firstSolved": 1796402167000,
-      "lastSolved": 1796402167000,
+      "path": "0196-delete-duplicate-emails",
+      "firstSolved": 1796494044000,
+      "lastSolved": 1796494044000,
       "langs": {
-        "cpp": {
-          "hash": "f825eb344c23e920096a9447272c65936a8345b05f20d0f5e7c336c257dddaac",
-          "file": "linked-list-cycle.cpp",
-          "label": "C++"
+        "mysql": {
+          "hash": "9430d1d9900155d53e24bb5229b94710c3a7904da0a5e3669d3ef690533fb724",
+          "file": "delete-duplicate-emails.sql",
+          "label": "MySQL"
         }
       },
       "submissions": [
         {
-          "lang": "cpp",
-          "label": "C++",
-          "runtime": "15 ms",
-          "memory": "14.9 MB",
-          "runtimePct": 7.517299999999992,
-          "memoryPct": 5.118999999999973,
-          "ts": 1796402167000,
-          "submissionId": 2209473356
+          "lang": "mysql",
+          "label": "MySQL",
+          "runtime": "778 ms",
+          "memory": "0B",
+          "runtimePct": 74.50500000000002,
+          "memoryPct": 100,
+          "ts": 1796494044000,
+          "submissionId": 2210264306
         }
       ]
     }
@@ -425,6 +456,7 @@
     "2026-11-30": 4,
     "2026-12-01": 2,
     "2026-12-02": 2,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-05": 1
   }
 }
