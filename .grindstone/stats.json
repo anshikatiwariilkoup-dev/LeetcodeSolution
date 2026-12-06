@@ -127,6 +127,38 @@
       ],
       "title": "Find All Numbers Disappeared in an Array"
     },
+    "isomorphic-strings": {
+      "difficulty": "Easy",
+      "firstSolved": 1796494222000,
+      "id": "205",
+      "langs": {
+        "cpp": {
+          "file": "isomorphic-strings.cpp",
+          "hash": "cad2a3ef1fe8cbb0e0831bfd452842c1fe0241c216a4b7a6a81cef3c3f7e4a3d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796494222000,
+      "path": "0205-isomorphic-strings",
+      "slug": "isomorphic-strings",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9 MB",
+          "memoryPct": 96.52359999999999,
+          "runtime": "4 ms",
+          "runtimePct": 19.735199999999995,
+          "submissionId": 2210266353,
+          "ts": 1796494222000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "title": "Isomorphic Strings"
+    },
     "linked-list-cycle": {
       "difficulty": "Easy",
       "firstSolved": 1796402167000,
@@ -449,22 +481,24 @@
       ],
       "title": "Shuffle the Array"
     },
-    "isomorphic-strings": {
-      "id": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "difficulty": "Easy",
+    "recover-binary-search-tree": {
+      "id": "99",
+      "title": "Recover Binary Search Tree",
+      "slug": "recover-binary-search-tree",
+      "difficulty": "Medium",
       "tags": [
-        "Hash Table",
-        "String"
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
       ],
-      "path": "0205-isomorphic-strings",
-      "firstSolved": 1796494222000,
-      "lastSolved": 1796494222000,
+      "path": "0099-recover-binary-search-tree",
+      "firstSolved": 1796579248000,
+      "lastSolved": 1796579248000,
       "langs": {
         "cpp": {
-          "hash": "cad2a3ef1fe8cbb0e0831bfd452842c1fe0241c216a4b7a6a81cef3c3f7e4a3d",
-          "file": "isomorphic-strings.cpp",
+          "hash": "20d25964eb425d4bf6417093c1078485729fc5ec9d3fece4aa156eecca7650a0",
+          "file": "recover-binary-search-tree.cpp",
           "label": "C++"
         }
       },
@@ -472,12 +506,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "4 ms",
-          "memory": "9 MB",
-          "runtimePct": 19.735199999999995,
-          "memoryPct": 96.52359999999999,
-          "ts": 1796494222000,
-          "submissionId": 2210266353
+          "runtime": "0 ms",
+          "memory": "60.9 MB",
+          "runtimePct": 100,
+          "memoryPct": 18.039599999999986,
+          "ts": 1796579248000,
+          "submissionId": 2210960953
         }
       ]
     }
@@ -489,6 +523,7 @@
     "2026-12-01": 2,
     "2026-12-02": 2,
     "2026-12-04": 1,
-    "2026-12-05": 2
+    "2026-12-05": 2,
+    "2026-12-06": 1
   }
 }
