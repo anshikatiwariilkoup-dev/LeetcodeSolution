@@ -484,6 +484,38 @@
       ],
       "title": "Rotate Image"
     },
+    "running-sum-of-1d-array": {
+      "difficulty": "Easy",
+      "firstSolved": 1797350897000,
+      "id": "1480",
+      "langs": {
+        "cpp": {
+          "file": "running-sum-of-1d-array.cpp",
+          "hash": "9a9a3b9aea76100f1b1ab58fc6faa71495d141e005dd2d7afc9728cbc7ce3058",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797350897000,
+      "path": "1480-running-sum-of-1d-array",
+      "slug": "running-sum-of-1d-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "12.5 MB",
+          "memoryPct": 73.72690000000003,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2217796864,
+          "ts": 1797350897000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Running Sum of 1d Array"
+    },
     "shuffle-the-array": {
       "difficulty": "Easy",
       "firstSolved": 1795887041000,
@@ -515,22 +547,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "running-sum-of-1d-array": {
-      "id": "1480",
-      "title": "Running Sum of 1d Array",
-      "slug": "running-sum-of-1d-array",
+    "find-pivot-index": {
+      "id": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
       "difficulty": "Easy",
       "tags": [
         "Array",
         "Prefix Sum"
       ],
-      "path": "1480-running-sum-of-1d-array",
-      "firstSolved": 1797350897000,
-      "lastSolved": 1797350897000,
+      "path": "0724-find-pivot-index",
+      "firstSolved": 1797352309000,
+      "lastSolved": 1797352309000,
       "langs": {
         "cpp": {
-          "hash": "9a9a3b9aea76100f1b1ab58fc6faa71495d141e005dd2d7afc9728cbc7ce3058",
-          "file": "running-sum-of-1d-array.cpp",
+          "hash": "f443c0ef31b46e28bf3704ec86a2adc0751f93fda246ff88f040529c5a6bd7ec",
+          "file": "find-pivot-index.cpp",
           "label": "C++"
         }
       },
@@ -538,12 +570,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "12.5 MB",
-          "runtimePct": 100,
-          "memoryPct": 73.72690000000003,
-          "ts": 1797350897000,
-          "submissionId": 2217796864
+          "runtime": "2 ms",
+          "memory": "35.8 MB",
+          "runtimePct": 25.847600000000003,
+          "memoryPct": 27.666899999999988,
+          "ts": 1797352309000,
+          "submissionId": 2217816629
         }
       ]
     }
@@ -557,6 +589,6 @@
     "2026-12-04": 1,
     "2026-12-05": 2,
     "2026-12-06": 1,
-    "2026-12-15": 1
+    "2026-12-15": 2
   }
 }
