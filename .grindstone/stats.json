@@ -288,6 +288,40 @@
       ],
       "title": "Product of Array Except Self"
     },
+    "recover-binary-search-tree": {
+      "difficulty": "Medium",
+      "firstSolved": 1796579248000,
+      "id": "99",
+      "langs": {
+        "cpp": {
+          "file": "recover-binary-search-tree.cpp",
+          "hash": "20d25964eb425d4bf6417093c1078485729fc5ec9d3fece4aa156eecca7650a0",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1796579248000,
+      "path": "0099-recover-binary-search-tree",
+      "slug": "recover-binary-search-tree",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "60.9 MB",
+          "memoryPct": 18.039599999999986,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2210960953,
+          "ts": 1796579248000
+        }
+      ],
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree",
+        "Binary Tree"
+      ],
+      "title": "Recover Binary Search Tree"
+    },
     "remove-duplicates-from-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1795945463000,
@@ -481,24 +515,22 @@
       ],
       "title": "Shuffle the Array"
     },
-    "recover-binary-search-tree": {
-      "id": "99",
-      "title": "Recover Binary Search Tree",
-      "slug": "recover-binary-search-tree",
-      "difficulty": "Medium",
+    "running-sum-of-1d-array": {
+      "id": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "Easy",
       "tags": [
-        "Tree",
-        "Depth-First Search",
-        "Binary Search Tree",
-        "Binary Tree"
+        "Array",
+        "Prefix Sum"
       ],
-      "path": "0099-recover-binary-search-tree",
-      "firstSolved": 1796579248000,
-      "lastSolved": 1796579248000,
+      "path": "1480-running-sum-of-1d-array",
+      "firstSolved": 1797350897000,
+      "lastSolved": 1797350897000,
       "langs": {
         "cpp": {
-          "hash": "20d25964eb425d4bf6417093c1078485729fc5ec9d3fece4aa156eecca7650a0",
-          "file": "recover-binary-search-tree.cpp",
+          "hash": "9a9a3b9aea76100f1b1ab58fc6faa71495d141e005dd2d7afc9728cbc7ce3058",
+          "file": "running-sum-of-1d-array.cpp",
           "label": "C++"
         }
       },
@@ -507,11 +539,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "60.9 MB",
+          "memory": "12.5 MB",
           "runtimePct": 100,
-          "memoryPct": 18.039599999999986,
-          "ts": 1796579248000,
-          "submissionId": 2210960953
+          "memoryPct": 73.72690000000003,
+          "ts": 1797350897000,
+          "submissionId": 2217796864
         }
       ]
     }
@@ -524,6 +556,7 @@
     "2026-12-02": 2,
     "2026-12-04": 1,
     "2026-12-05": 2,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-15": 1
   }
 }
