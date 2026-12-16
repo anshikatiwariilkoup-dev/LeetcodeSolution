@@ -320,6 +320,39 @@
       ],
       "title": "Product of Array Except Self"
     },
+    "range-sum-query-immutable": {
+      "difficulty": "Easy",
+      "firstSolved": 1797404610000,
+      "id": "303",
+      "langs": {
+        "cpp": {
+          "file": "range-sum-query-immutable.cpp",
+          "hash": "258b9ef64488846d130aac5c129a5e8c47966f535f8dd555e97f556e7b980666",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797404610000,
+      "path": "0303-range-sum-query-immutable",
+      "slug": "range-sum-query-immutable",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "23.9 MB",
+          "memoryPct": 35.0139,
+          "runtime": "4 ms",
+          "runtimePct": 90.76559999999999,
+          "submissionId": 2218209430,
+          "ts": 1797404610000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Design",
+        "Prefix Sum"
+      ],
+      "title": "Range Sum Query - Immutable"
+    },
     "recover-binary-search-tree": {
       "difficulty": "Medium",
       "firstSolved": 1796579248000,
@@ -579,23 +612,23 @@
       ],
       "title": "Shuffle the Array"
     },
-    "range-sum-query-immutable": {
-      "id": "303",
-      "title": "Range Sum Query - Immutable",
-      "slug": "range-sum-query-immutable",
-      "difficulty": "Easy",
+    "maximum-subarray": {
+      "id": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Design",
-        "Prefix Sum"
+        "Divide and Conquer",
+        "Dynamic Programming"
       ],
-      "path": "0303-range-sum-query-immutable",
-      "firstSolved": 1797404610000,
-      "lastSolved": 1797404610000,
+      "path": "0053-maximum-subarray",
+      "firstSolved": 1797405287000,
+      "lastSolved": 1797405287000,
       "langs": {
         "cpp": {
-          "hash": "258b9ef64488846d130aac5c129a5e8c47966f535f8dd555e97f556e7b980666",
-          "file": "range-sum-query-immutable.cpp",
+          "hash": "5a945cc7b6d4281960325d118cbeab6f315a31caab18eb16c247648538e21152",
+          "file": "maximum-subarray.cpp",
           "label": "C++"
         }
       },
@@ -603,12 +636,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "4 ms",
-          "memory": "23.9 MB",
-          "runtimePct": 90.76559999999999,
-          "memoryPct": 35.0139,
-          "ts": 1797404610000,
-          "submissionId": 2218209430
+          "runtime": "0 ms",
+          "memory": "71.5 MB",
+          "runtimePct": 100,
+          "memoryPct": 94.64960000000005,
+          "ts": 1797405287000,
+          "submissionId": 2218217227
         }
       ]
     }
@@ -623,6 +656,6 @@
     "2026-12-05": 2,
     "2026-12-06": 1,
     "2026-12-15": 2,
-    "2026-12-16": 1
+    "2026-12-16": 2
   }
 }
