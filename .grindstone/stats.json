@@ -1,5 +1,37 @@
 {
   "problems": {
+    "best-time-to-buy-and-sell-stock": {
+      "difficulty": "Easy",
+      "firstSolved": 1797405419000,
+      "id": "121",
+      "langs": {
+        "cpp": {
+          "file": "best-time-to-buy-and-sell-stock.cpp",
+          "hash": "e8c6b70b87d85037ae3e77ad357a7ba7399eba5ce04798ad280c6d77875afb02",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797405419000,
+      "path": "0121-best-time-to-buy-and-sell-stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "97.1 MB",
+          "memoryPct": 96.03289999999998,
+          "runtime": "1 ms",
+          "runtimePct": 60.475,
+          "submissionId": 2218218691,
+          "ts": 1797405419000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "title": "Best Time to Buy and Sell Stock"
+    },
     "build-array-from-permutation": {
       "difficulty": "Easy",
       "firstSolved": 1796048817000,
@@ -645,22 +677,23 @@
       ],
       "title": "Shuffle the Array"
     },
-    "best-time-to-buy-and-sell-stock": {
-      "id": "121",
-      "title": "Best Time to Buy and Sell Stock",
-      "slug": "best-time-to-buy-and-sell-stock",
-      "difficulty": "Easy",
+    "best-time-to-buy-and-sell-stock-ii": {
+      "id": "122",
+      "title": "Best Time to Buy and Sell Stock II",
+      "slug": "best-time-to-buy-and-sell-stock-ii",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Dynamic Programming"
+        "Dynamic Programming",
+        "Greedy"
       ],
-      "path": "0121-best-time-to-buy-and-sell-stock",
-      "firstSolved": 1797405419000,
-      "lastSolved": 1797405419000,
+      "path": "0122-best-time-to-buy-and-sell-stock-ii",
+      "firstSolved": 1797421921000,
+      "lastSolved": 1797421921000,
       "langs": {
         "cpp": {
-          "hash": "e8c6b70b87d85037ae3e77ad357a7ba7399eba5ce04798ad280c6d77875afb02",
-          "file": "best-time-to-buy-and-sell-stock.cpp",
+          "hash": "c151671b87630558e6eae4334b402d541f2f44767bbef6e7a8495a3f2bf15bbe",
+          "file": "best-time-to-buy-and-sell-stock-ii.cpp",
           "label": "C++"
         }
       },
@@ -668,12 +701,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "97.1 MB",
-          "runtimePct": 60.475,
-          "memoryPct": 96.03289999999998,
-          "ts": 1797405419000,
-          "submissionId": 2218218691
+          "runtime": "0 ms",
+          "memory": "19.9 MB",
+          "runtimePct": 100,
+          "memoryPct": 87.0197,
+          "ts": 1797421921000,
+          "submissionId": 2218384797
         }
       ]
     }
@@ -688,6 +721,6 @@
     "2026-12-05": 2,
     "2026-12-06": 1,
     "2026-12-15": 2,
-    "2026-12-16": 3
+    "2026-12-16": 4
   }
 }
