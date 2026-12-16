@@ -127,6 +127,38 @@
       ],
       "title": "Find All Numbers Disappeared in an Array"
     },
+    "find-pivot-index": {
+      "difficulty": "Easy",
+      "firstSolved": 1797352309000,
+      "id": "724",
+      "langs": {
+        "cpp": {
+          "file": "find-pivot-index.cpp",
+          "hash": "f443c0ef31b46e28bf3704ec86a2adc0751f93fda246ff88f040529c5a6bd7ec",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797352309000,
+      "path": "0724-find-pivot-index",
+      "slug": "find-pivot-index",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "35.8 MB",
+          "memoryPct": 27.666899999999988,
+          "runtime": "2 ms",
+          "runtimePct": 25.847600000000003,
+          "submissionId": 2217816629,
+          "ts": 1797352309000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Find Pivot Index"
+    },
     "isomorphic-strings": {
       "difficulty": "Easy",
       "firstSolved": 1796494222000,
@@ -547,22 +579,23 @@
       ],
       "title": "Shuffle the Array"
     },
-    "find-pivot-index": {
-      "id": "724",
-      "title": "Find Pivot Index",
-      "slug": "find-pivot-index",
+    "range-sum-query-immutable": {
+      "id": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
       "difficulty": "Easy",
       "tags": [
         "Array",
+        "Design",
         "Prefix Sum"
       ],
-      "path": "0724-find-pivot-index",
-      "firstSolved": 1797352309000,
-      "lastSolved": 1797352309000,
+      "path": "0303-range-sum-query-immutable",
+      "firstSolved": 1797404610000,
+      "lastSolved": 1797404610000,
       "langs": {
         "cpp": {
-          "hash": "f443c0ef31b46e28bf3704ec86a2adc0751f93fda246ff88f040529c5a6bd7ec",
-          "file": "find-pivot-index.cpp",
+          "hash": "258b9ef64488846d130aac5c129a5e8c47966f535f8dd555e97f556e7b980666",
+          "file": "range-sum-query-immutable.cpp",
           "label": "C++"
         }
       },
@@ -570,12 +603,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "35.8 MB",
-          "runtimePct": 25.847600000000003,
-          "memoryPct": 27.666899999999988,
-          "ts": 1797352309000,
-          "submissionId": 2217816629
+          "runtime": "4 ms",
+          "memory": "23.9 MB",
+          "runtimePct": 90.76559999999999,
+          "memoryPct": 35.0139,
+          "ts": 1797404610000,
+          "submissionId": 2218209430
         }
       ]
     }
@@ -589,6 +622,7 @@
     "2026-12-04": 1,
     "2026-12-05": 2,
     "2026-12-06": 1,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 1
   }
 }
