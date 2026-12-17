@@ -809,22 +809,55 @@
       "title": "Squares of a Sorted Array"
     },
     "two-sum-ii-input-array-is-sorted": {
-      "id": "167",
-      "title": "Two Sum II - Input Array Is Sorted",
-      "slug": "two-sum-ii-input-array-is-sorted",
       "difficulty": "Medium",
+      "firstSolved": 1797510317000,
+      "id": "167",
+      "langs": {
+        "cpp": {
+          "file": "two-sum-ii-input-array-is-sorted.cpp",
+          "hash": "d7bb1c36fe6fda846142418f4cd1218cffa980232b5345d8df64a4949bd1a4f1",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797510317000,
+      "path": "0167-two-sum-ii-input-array-is-sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "25.5 MB",
+          "memoryPct": 66.2951,
+          "runtime": "1 ms",
+          "runtimePct": 29.6203,
+          "submissionId": 2219134094,
+          "ts": 1797510317000
+        }
+      ],
       "tags": [
         "Array",
         "Two Pointers",
         "Binary Search"
       ],
-      "path": "0167-two-sum-ii-input-array-is-sorted",
-      "firstSolved": 1797510317000,
-      "lastSolved": 1797510317000,
+      "title": "Two Sum II - Input Array Is Sorted"
+    },
+    "3sum": {
+      "id": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "path": "0015-3sum",
+      "firstSolved": 1797510386000,
+      "lastSolved": 1797510386000,
       "langs": {
         "cpp": {
-          "hash": "d7bb1c36fe6fda846142418f4cd1218cffa980232b5345d8df64a4949bd1a4f1",
-          "file": "two-sum-ii-input-array-is-sorted.cpp",
+          "hash": "a11ab9784159b70271ef4d9982223d4937f55b74292e62f2f66dea60884d442d",
+          "file": "3sum.cpp",
           "label": "C++"
         }
       },
@@ -832,12 +865,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "25.5 MB",
-          "runtimePct": 29.6203,
-          "memoryPct": 66.2951,
-          "ts": 1797510317000,
-          "submissionId": 2219134094
+          "runtime": "38 ms",
+          "memory": "29.4 MB",
+          "runtimePct": 98.68209999999999,
+          "memoryPct": 24.139099999999964,
+          "ts": 1797510386000,
+          "submissionId": 2219134761
         }
       ]
     }
@@ -853,6 +886,6 @@
     "2026-12-06": 1,
     "2026-12-15": 2,
     "2026-12-16": 5,
-    "2026-12-17": 3
+    "2026-12-17": 4
   }
 }
