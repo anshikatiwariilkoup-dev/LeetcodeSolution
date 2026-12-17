@@ -387,6 +387,38 @@
       ],
       "title": "Maximum Subarray"
     },
+    "move-zeroes": {
+      "difficulty": "Easy",
+      "firstSolved": 1797494436000,
+      "id": "283",
+      "langs": {
+        "cpp": {
+          "file": "move-zeroes.cpp",
+          "hash": "322c6641a9e527968b49db1e6cc3ecd503ba6d7707c979ce5f3f7f413abead5b",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797494436000,
+      "path": "0283-move-zeroes",
+      "slug": "move-zeroes",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "23.7 MB",
+          "memoryPct": 64.78899999999999,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2218975791,
+          "ts": 1797494436000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Move Zeroes"
+    },
     "next-permutation": {
       "difficulty": "Medium",
       "firstSolved": 1795943565000,
@@ -743,22 +775,23 @@
       ],
       "title": "Shuffle the Array"
     },
-    "move-zeroes": {
-      "id": "283",
-      "title": "Move Zeroes",
-      "slug": "move-zeroes",
+    "squares-of-a-sorted-array": {
+      "id": "977",
+      "title": "Squares of a Sorted Array",
+      "slug": "squares-of-a-sorted-array",
       "difficulty": "Easy",
       "tags": [
         "Array",
-        "Two Pointers"
+        "Two Pointers",
+        "Sorting"
       ],
-      "path": "0283-move-zeroes",
-      "firstSolved": 1797494436000,
-      "lastSolved": 1797494436000,
+      "path": "0977-squares-of-a-sorted-array",
+      "firstSolved": 1797495958000,
+      "lastSolved": 1797495958000,
       "langs": {
         "cpp": {
-          "hash": "322c6641a9e527968b49db1e6cc3ecd503ba6d7707c979ce5f3f7f413abead5b",
-          "file": "move-zeroes.cpp",
+          "hash": "293b8d46c9bff13408a20b829f204258373597fbc94b5197bba241facf8340e4",
+          "file": "squares-of-a-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -766,12 +799,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "23.7 MB",
-          "runtimePct": 100,
-          "memoryPct": 64.78899999999999,
-          "ts": 1797494436000,
-          "submissionId": 2218975791
+          "runtime": "880 ms",
+          "memory": "30.1 MB",
+          "runtimePct": 7.309799999999996,
+          "memoryPct": 89.5597,
+          "ts": 1797495958000,
+          "submissionId": 2218990426
         }
       ]
     }
@@ -787,6 +820,6 @@
     "2026-12-06": 1,
     "2026-12-15": 2,
     "2026-12-16": 5,
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
