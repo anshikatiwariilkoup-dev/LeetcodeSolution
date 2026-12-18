@@ -356,6 +356,39 @@
       ],
       "title": "Linked List Cycle"
     },
+    "longest-substring-without-repeating-characters": {
+      "difficulty": "Medium",
+      "firstSolved": 1797615650000,
+      "id": "3",
+      "langs": {
+        "cpp": {
+          "file": "longest-substring-without-repeating-characters.cpp",
+          "hash": "e2b2fef285439ac5d4719fbdcaffd19ab4de94b5545557f36d0241c2cc0bf7a6",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797615650000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "19.3 MB",
+          "memoryPct": 54.00639999999999,
+          "runtime": "45 ms",
+          "runtimePct": 64.13239999999993,
+          "submissionId": 2220007222,
+          "ts": 1797615650000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Substring Without Repeating Characters"
+    },
     "max-consecutive-ones": {
       "difficulty": "Easy",
       "firstSolved": 1796133909000,
@@ -943,23 +976,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "longest-substring-without-repeating-characters": {
-      "id": "3",
-      "title": "Longest Substring Without Repeating Characters",
-      "slug": "longest-substring-without-repeating-characters",
+    "find-all-anagrams-in-a-string": {
+      "id": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
       "difficulty": "Medium",
       "tags": [
         "Hash Table",
         "String",
         "Sliding Window"
       ],
-      "path": "0003-longest-substring-without-repeating-characters",
-      "firstSolved": 1797615650000,
-      "lastSolved": 1797615650000,
+      "path": "0438-find-all-anagrams-in-a-string",
+      "firstSolved": 1797615671000,
+      "lastSolved": 1797615671000,
       "langs": {
         "cpp": {
-          "hash": "e2b2fef285439ac5d4719fbdcaffd19ab4de94b5545557f36d0241c2cc0bf7a6",
-          "file": "longest-substring-without-repeating-characters.cpp",
+          "hash": "9803f2951a899c592b31f197aa3a929333020cc10b55b530ab4c0c79db3804f8",
+          "file": "find-all-anagrams-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -967,12 +1000,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "45 ms",
-          "memory": "19.3 MB",
-          "runtimePct": 64.13239999999993,
-          "memoryPct": 54.00639999999999,
-          "ts": 1797615650000,
-          "submissionId": 2220007222
+          "runtime": "357 ms",
+          "memory": "11.4 MB",
+          "runtimePct": 6.519699999999978,
+          "memoryPct": 88.1254,
+          "ts": 1797615671000,
+          "submissionId": 2220007448
         }
       ]
     }
@@ -989,6 +1022,6 @@
     "2026-12-15": 2,
     "2026-12-16": 5,
     "2026-12-17": 4,
-    "2026-12-18": 3
+    "2026-12-18": 4
   }
 }

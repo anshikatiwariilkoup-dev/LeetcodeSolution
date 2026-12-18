@@ -7,9 +7,9 @@ My accepted LeetCode solutions, committed automatically by **Grindstone** every 
 
 | Total | 🟢 Easy | 🟡 Medium | 🔴 Hard | 🔥 Streak | 🏆 Best |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **30** | 17 | 13 | 0 | 4d | 5d |
+| **31** | 17 | 14 | 0 | 4d | 5d |
 
-**Top topics:** `Array ×25` `Two Pointers ×11` `Prefix Sum ×5` `Hash Table ×4` `Sorting ×3` `Dynamic Programming ×3` `String ×2` `Sliding Window ×2` `Greedy ×2` `Math ×2` `Matrix ×2` `Binary Search ×2`
+**Top topics:** `Array ×25` `Two Pointers ×11` `Hash Table ×5` `Prefix Sum ×5` `String ×3` `Sliding Window ×3` `Sorting ×3` `Dynamic Programming ×3` `Greedy ×2` `Math ×2` `Matrix ×2` `Binary Search ×2`
 
 ## 🧩 Solutions
 
@@ -36,6 +36,7 @@ My accepted LeetCode solutions, committed automatically by **Grindstone** every 
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 Medium | [C++](./0238-product-of-array-except-self/product-of-array-except-self.cpp) | 2026-12-02 |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | [C++](./0283-move-zeroes/move-zeroes.cpp) | 2026-12-17 |
 | 303 | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | 🟢 Easy | [C++](./0303-range-sum-query-immutable/range-sum-query-immutable.cpp) | 2026-12-16 |
+| 438 | [Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | 🟡 Medium | [C++](./0438-find-all-anagrams-in-a-string/find-all-anagrams-in-a-string.cpp) | 2026-12-18 |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | 🟢 Easy | [C++](./0448-find-all-numbers-disappeared-in-an-array/find-all-numbers-disappeared-in-an-array.cpp) | 2026-12-01 |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | 🟢 Easy | [C++](./0485-max-consecutive-ones/max-consecutive-ones.cpp) | 2026-12-01 |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | 🟢 Easy | [C++](./0724-find-pivot-index/find-pivot-index.cpp) | 2026-12-15 |
