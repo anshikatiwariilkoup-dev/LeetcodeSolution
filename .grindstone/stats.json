@@ -420,6 +420,40 @@
       ],
       "title": "Maximum Subarray"
     },
+    "minimum-size-subarray-sum": {
+      "difficulty": "Medium",
+      "firstSolved": 1797615593000,
+      "id": "209",
+      "langs": {
+        "cpp": {
+          "file": "minimum-size-subarray-sum.cpp",
+          "hash": "af73a36746193d287184d853e68fd3a00391d88be61a5801a049f2247478b7dd",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797615593000,
+      "path": "0209-minimum-size-subarray-sum",
+      "slug": "minimum-size-subarray-sum",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "42.1 MB",
+          "memoryPct": 6.730800000000016,
+          "runtime": "1 ms",
+          "runtimePct": 31.604200000000006,
+          "submissionId": 2220006599,
+          "ts": 1797615593000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "title": "Minimum Size Subarray Sum"
+    },
     "move-zeroes": {
       "difficulty": "Easy",
       "firstSolved": 1797494436000,
@@ -909,24 +943,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "minimum-size-subarray-sum": {
-      "id": "209",
-      "title": "Minimum Size Subarray Sum",
-      "slug": "minimum-size-subarray-sum",
+    "longest-substring-without-repeating-characters": {
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
       "tags": [
-        "Array",
-        "Binary Search",
-        "Sliding Window",
-        "Prefix Sum"
+        "Hash Table",
+        "String",
+        "Sliding Window"
       ],
-      "path": "0209-minimum-size-subarray-sum",
-      "firstSolved": 1797615593000,
-      "lastSolved": 1797615593000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "firstSolved": 1797615650000,
+      "lastSolved": 1797615650000,
       "langs": {
         "cpp": {
-          "hash": "af73a36746193d287184d853e68fd3a00391d88be61a5801a049f2247478b7dd",
-          "file": "minimum-size-subarray-sum.cpp",
+          "hash": "e2b2fef285439ac5d4719fbdcaffd19ab4de94b5545557f36d0241c2cc0bf7a6",
+          "file": "longest-substring-without-repeating-characters.cpp",
           "label": "C++"
         }
       },
@@ -934,12 +967,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "42.1 MB",
-          "runtimePct": 31.604200000000006,
-          "memoryPct": 6.730800000000016,
-          "ts": 1797615593000,
-          "submissionId": 2220006599
+          "runtime": "45 ms",
+          "memory": "19.3 MB",
+          "runtimePct": 64.13239999999993,
+          "memoryPct": 54.00639999999999,
+          "ts": 1797615650000,
+          "submissionId": 2220007222
         }
       ]
     }
@@ -956,6 +989,6 @@
     "2026-12-15": 2,
     "2026-12-16": 5,
     "2026-12-17": 4,
-    "2026-12-18": 2
+    "2026-12-18": 3
   }
 }
