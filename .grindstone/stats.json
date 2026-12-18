@@ -808,6 +808,41 @@
       ],
       "title": "Shuffle the Array"
     },
+    "sort-colors": {
+      "difficulty": "Medium",
+      "firstSolved": 1797615562000,
+      "id": "75",
+      "langs": {
+        "cpp": {
+          "file": "sort-colors.cpp",
+          "hash": "20361f66e4152b61aaeab46a45e01abda449f9d47fdb5447b98215228a8cb841",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797615562000,
+      "path": "0075-sort-colors",
+      "slug": "sort-colors",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.7 MB",
+          "memoryPct": 41.25060000000001,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2220006262,
+          "ts": 1797615562000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "title": "Sort Colors"
+    },
     "squares-of-a-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1797495958000,
@@ -874,25 +909,24 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "sort-colors": {
-      "id": "75",
-      "title": "Sort Colors",
-      "slug": "sort-colors",
+    "minimum-size-subarray-sum": {
+      "id": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Two Pointers",
-        "Sorting",
-        "Quicksort",
-        "Bubble Sort"
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
       ],
-      "path": "0075-sort-colors",
-      "firstSolved": 1797615562000,
-      "lastSolved": 1797615562000,
+      "path": "0209-minimum-size-subarray-sum",
+      "firstSolved": 1797615593000,
+      "lastSolved": 1797615593000,
       "langs": {
         "cpp": {
-          "hash": "20361f66e4152b61aaeab46a45e01abda449f9d47fdb5447b98215228a8cb841",
-          "file": "sort-colors.cpp",
+          "hash": "af73a36746193d287184d853e68fd3a00391d88be61a5801a049f2247478b7dd",
+          "file": "minimum-size-subarray-sum.cpp",
           "label": "C++"
         }
       },
@@ -900,12 +934,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "11.7 MB",
-          "runtimePct": 100,
-          "memoryPct": 41.25060000000001,
-          "ts": 1797615562000,
-          "submissionId": 2220006262
+          "runtime": "1 ms",
+          "memory": "42.1 MB",
+          "runtimePct": 31.604200000000006,
+          "memoryPct": 6.730800000000016,
+          "ts": 1797615593000,
+          "submissionId": 2220006599
         }
       ]
     }
@@ -922,6 +956,6 @@
     "2026-12-15": 2,
     "2026-12-16": 5,
     "2026-12-17": 4,
-    "2026-12-18": 1
+    "2026-12-18": 2
   }
 }
