@@ -226,6 +226,39 @@
       ],
       "title": "Delete Duplicate Emails"
     },
+    "find-all-anagrams-in-a-string": {
+      "difficulty": "Medium",
+      "firstSolved": 1797615671000,
+      "id": "438",
+      "langs": {
+        "cpp": {
+          "file": "find-all-anagrams-in-a-string.cpp",
+          "hash": "9803f2951a899c592b31f197aa3a929333020cc10b55b530ab4c0c79db3804f8",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797615671000,
+      "path": "0438-find-all-anagrams-in-a-string",
+      "slug": "find-all-anagrams-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.4 MB",
+          "memoryPct": 88.1254,
+          "runtime": "357 ms",
+          "runtimePct": 6.519699999999978,
+          "submissionId": 2220007448,
+          "ts": 1797615671000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Find All Anagrams in a String"
+    },
     "find-all-numbers-disappeared-in-an-array": {
       "difficulty": "Easy",
       "firstSolved": 1796134571000,
@@ -976,23 +1009,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "find-all-anagrams-in-a-string": {
-      "id": "438",
-      "title": "Find All Anagrams in a String",
-      "slug": "find-all-anagrams-in-a-string",
+    "merge-intervals": {
+      "id": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
       "difficulty": "Medium",
       "tags": [
-        "Hash Table",
-        "String",
-        "Sliding Window"
+        "Array",
+        "Sorting",
+        "Quicksort"
       ],
-      "path": "0438-find-all-anagrams-in-a-string",
-      "firstSolved": 1797615671000,
-      "lastSolved": 1797615671000,
+      "path": "0056-merge-intervals",
+      "firstSolved": 1797703185000,
+      "lastSolved": 1797703185000,
       "langs": {
         "cpp": {
-          "hash": "9803f2951a899c592b31f197aa3a929333020cc10b55b530ab4c0c79db3804f8",
-          "file": "find-all-anagrams-in-a-string.cpp",
+          "hash": "4ec5734280cb21aed111f954bf7177a9b068d3b919ef8e2d9f4952cdc1d73790",
+          "file": "merge-intervals.cpp",
           "label": "C++"
         }
       },
@@ -1000,12 +1033,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "357 ms",
-          "memory": "11.4 MB",
-          "runtimePct": 6.519699999999978,
-          "memoryPct": 88.1254,
-          "ts": 1797615671000,
-          "submissionId": 2220007448
+          "runtime": "8 ms",
+          "memory": "23.8 MB",
+          "runtimePct": 24.85350000000001,
+          "memoryPct": 68.19540000000003,
+          "ts": 1797703185000,
+          "submissionId": 2220719322
         }
       ]
     }
@@ -1022,6 +1055,7 @@
     "2026-12-15": 2,
     "2026-12-16": 5,
     "2026-12-17": 4,
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-19": 1
   }
 }
