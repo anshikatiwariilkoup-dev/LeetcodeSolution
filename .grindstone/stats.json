@@ -486,6 +486,39 @@
       ],
       "title": "Maximum Subarray"
     },
+    "merge-intervals": {
+      "difficulty": "Medium",
+      "firstSolved": 1797703185000,
+      "id": "56",
+      "langs": {
+        "cpp": {
+          "file": "merge-intervals.cpp",
+          "hash": "4ec5734280cb21aed111f954bf7177a9b068d3b919ef8e2d9f4952cdc1d73790",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797703185000,
+      "path": "0056-merge-intervals",
+      "slug": "merge-intervals",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "23.8 MB",
+          "memoryPct": 68.19540000000003,
+          "runtime": "8 ms",
+          "runtimePct": 24.85350000000001,
+          "submissionId": 2220719322,
+          "ts": 1797703185000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "title": "Merge Intervals"
+    },
     "minimum-size-subarray-sum": {
       "difficulty": "Medium",
       "firstSolved": 1797615593000,
@@ -1009,23 +1042,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "merge-intervals": {
-      "id": "56",
-      "title": "Merge Intervals",
-      "slug": "merge-intervals",
+    "3sum-closest": {
+      "id": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Sorting",
-        "Quicksort"
+        "Two Pointers",
+        "Sorting"
       ],
-      "path": "0056-merge-intervals",
-      "firstSolved": 1797703185000,
-      "lastSolved": 1797703185000,
+      "path": "0016-3sum-closest",
+      "firstSolved": 1797703801000,
+      "lastSolved": 1797703801000,
       "langs": {
         "cpp": {
-          "hash": "4ec5734280cb21aed111f954bf7177a9b068d3b919ef8e2d9f4952cdc1d73790",
-          "file": "merge-intervals.cpp",
+          "hash": "879667102fea3efb4719467e641388a8958b5823522480d604d86e1ceafc19f3",
+          "file": "3sum-closest.cpp",
           "label": "C++"
         }
       },
@@ -1033,12 +1066,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "8 ms",
-          "memory": "23.8 MB",
-          "runtimePct": 24.85350000000001,
-          "memoryPct": 68.19540000000003,
-          "ts": 1797703185000,
-          "submissionId": 2220719322
+          "runtime": "12 ms",
+          "memory": "14.1 MB",
+          "runtimePct": 50.45270000000001,
+          "memoryPct": 23.51379999999999,
+          "ts": 1797703801000,
+          "submissionId": 2220725976
         }
       ]
     }
@@ -1056,6 +1089,6 @@
     "2026-12-16": 5,
     "2026-12-17": 4,
     "2026-12-18": 4,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }
