@@ -486,6 +486,40 @@
       ],
       "title": "Max Consecutive Ones"
     },
+    "max-consecutive-ones-iii": {
+      "difficulty": "Medium",
+      "firstSolved": 1797759579000,
+      "id": "1004",
+      "langs": {
+        "cpp": {
+          "file": "max-consecutive-ones-iii.cpp",
+          "hash": "c0610b5fa47f60b250f588dbe2e673fbae82b486365b4313e7595960dd4e3f51",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797759579000,
+      "path": "1004-max-consecutive-ones-iii",
+      "slug": "max-consecutive-ones-iii",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "79.3 MB",
+          "memoryPct": 57.73870000000002,
+          "runtime": "3 ms",
+          "runtimePct": 22.4494,
+          "submissionId": 2221099109,
+          "ts": 1797759579000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "title": "Max Consecutive Ones III"
+    },
     "maximum-average-subarray-i": {
       "difficulty": "Easy",
       "firstSolved": 1797756766000,
@@ -1107,24 +1141,22 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "max-consecutive-ones-iii": {
-      "id": "1004",
-      "title": "Max Consecutive Ones III",
-      "slug": "max-consecutive-ones-iii",
+    "maximum-number-of-vowels-in-a-substring-of-given-length": {
+      "id": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
       "difficulty": "Medium",
       "tags": [
-        "Array",
-        "Binary Search",
-        "Sliding Window",
-        "Prefix Sum"
+        "String",
+        "Sliding Window"
       ],
-      "path": "1004-max-consecutive-ones-iii",
-      "firstSolved": 1797759579000,
-      "lastSolved": 1797759579000,
+      "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "firstSolved": 1797767837000,
+      "lastSolved": 1797767837000,
       "langs": {
         "cpp": {
-          "hash": "c0610b5fa47f60b250f588dbe2e673fbae82b486365b4313e7595960dd4e3f51",
-          "file": "max-consecutive-ones-iii.cpp",
+          "hash": "5a74856ccb900629062517ea75720e318048f0ff6d71a51cfea02363e022e9cf",
+          "file": "maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
           "label": "C++"
         }
       },
@@ -1132,12 +1164,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "79.3 MB",
-          "runtimePct": 22.4494,
-          "memoryPct": 57.73870000000002,
-          "ts": 1797759579000,
-          "submissionId": 2221099109
+          "runtime": "6 ms",
+          "memory": "12.9 MB",
+          "runtimePct": 72.3125,
+          "memoryPct": 90.89150000000001,
+          "ts": 1797767837000,
+          "submissionId": 2221163201
         }
       ]
     }
@@ -1156,6 +1188,6 @@
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 3
   }
 }
