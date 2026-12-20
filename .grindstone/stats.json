@@ -486,6 +486,38 @@
       ],
       "title": "Max Consecutive Ones"
     },
+    "maximum-average-subarray-i": {
+      "difficulty": "Easy",
+      "firstSolved": 1797756766000,
+      "id": "643",
+      "langs": {
+        "cpp": {
+          "file": "maximum-average-subarray-i.cpp",
+          "hash": "6191563d646f3c4ddf87b5de6f4617dd0a1e25cf542afb4ee46ffd672b805650",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797756766000,
+      "path": "0643-maximum-average-subarray-i",
+      "slug": "maximum-average-subarray-i",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "113.5 MB",
+          "memoryPct": 76.42749999999998,
+          "runtime": "1 ms",
+          "runtimePct": 75.3182,
+          "submissionId": 2221078323,
+          "ts": 1797756766000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Sliding Window"
+      ],
+      "title": "Maximum Average Subarray I"
+    },
     "maximum-subarray": {
       "difficulty": "Medium",
       "firstSolved": 1797405287000,
@@ -1075,22 +1107,24 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "maximum-average-subarray-i": {
-      "id": "643",
-      "title": "Maximum Average Subarray I",
-      "slug": "maximum-average-subarray-i",
-      "difficulty": "Easy",
+    "max-consecutive-ones-iii": {
+      "id": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Sliding Window"
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
       ],
-      "path": "0643-maximum-average-subarray-i",
-      "firstSolved": 1797756766000,
-      "lastSolved": 1797756766000,
+      "path": "1004-max-consecutive-ones-iii",
+      "firstSolved": 1797759579000,
+      "lastSolved": 1797759579000,
       "langs": {
         "cpp": {
-          "hash": "6191563d646f3c4ddf87b5de6f4617dd0a1e25cf542afb4ee46ffd672b805650",
-          "file": "maximum-average-subarray-i.cpp",
+          "hash": "c0610b5fa47f60b250f588dbe2e673fbae82b486365b4313e7595960dd4e3f51",
+          "file": "max-consecutive-ones-iii.cpp",
           "label": "C++"
         }
       },
@@ -1098,12 +1132,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "113.5 MB",
-          "runtimePct": 75.3182,
-          "memoryPct": 76.42749999999998,
-          "ts": 1797756766000,
-          "submissionId": 2221078323
+          "runtime": "3 ms",
+          "memory": "79.3 MB",
+          "runtimePct": 22.4494,
+          "memoryPct": 57.73870000000002,
+          "ts": 1797759579000,
+          "submissionId": 2221099109
         }
       ]
     }
@@ -1122,6 +1156,6 @@
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
