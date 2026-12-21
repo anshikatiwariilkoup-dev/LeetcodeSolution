@@ -552,6 +552,38 @@
       ],
       "title": "Maximum Average Subarray I"
     },
+    "maximum-number-of-vowels-in-a-substring-of-given-length": {
+      "difficulty": "Medium",
+      "firstSolved": 1797767837000,
+      "id": "1456",
+      "langs": {
+        "cpp": {
+          "file": "maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
+          "hash": "5a74856ccb900629062517ea75720e318048f0ff6d71a51cfea02363e022e9cf",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797767837000,
+      "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "12.9 MB",
+          "memoryPct": 90.89150000000001,
+          "runtime": "6 ms",
+          "runtimePct": 72.3125,
+          "submissionId": 2221163201,
+          "ts": 1797767837000
+        }
+      ],
+      "tags": [
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Maximum Number of Vowels in a Substring of Given Length"
+    },
     "maximum-subarray": {
       "difficulty": "Medium",
       "firstSolved": 1797405287000,
@@ -1141,22 +1173,26 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "maximum-number-of-vowels-in-a-substring-of-given-length": {
-      "id": "1456",
-      "title": "Maximum Number of Vowels in a Substring of Given Length",
-      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
-      "difficulty": "Medium",
+    "majority-element": {
+      "id": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
       "tags": [
-        "String",
-        "Sliding Window"
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
       ],
-      "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
-      "firstSolved": 1797767837000,
-      "lastSolved": 1797767837000,
+      "path": "0169-majority-element",
+      "firstSolved": 1797863686000,
+      "lastSolved": 1797863686000,
       "langs": {
         "cpp": {
-          "hash": "5a74856ccb900629062517ea75720e318048f0ff6d71a51cfea02363e022e9cf",
-          "file": "maximum-number-of-vowels-in-a-substring-of-given-length.cpp",
+          "hash": "1c93a7936bbf28bb353873e9e7c8f3862775fa8292a5f14a2187e6cd5f4f4728",
+          "file": "majority-element.cpp",
           "label": "C++"
         }
       },
@@ -1164,12 +1200,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "12.9 MB",
-          "runtimePct": 72.3125,
-          "memoryPct": 90.89150000000001,
-          "ts": 1797767837000,
-          "submissionId": 2221163201
+          "runtime": "0 ms",
+          "memory": "42.1 MB",
+          "runtimePct": 100,
+          "memoryPct": 36.510000000000026,
+          "ts": 1797863686000,
+          "submissionId": 2221918534
         }
       ]
     }
@@ -1188,6 +1224,7 @@
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 2,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 1
   }
 }
