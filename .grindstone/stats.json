@@ -356,6 +356,38 @@
       ],
       "title": "Find Pivot Index"
     },
+    "first-missing-positive": {
+      "difficulty": "Hard",
+      "firstSolved": 1797925062000,
+      "id": "41",
+      "langs": {
+        "cpp": {
+          "file": "first-missing-positive.cpp",
+          "hash": "cdaf142cb288b0d65626cda0c831e44dc4bb47fe4d39a07523bfd050ee9833c5",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797925062000,
+      "path": "0041-first-missing-positive",
+      "slug": "first-missing-positive",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "74.3 MB",
+          "memoryPct": 86.40129999999999,
+          "runtime": "15 ms",
+          "runtimePct": 22.902099999999994,
+          "submissionId": 2222403730,
+          "ts": 1797925062000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "title": "First Missing Positive"
+    },
     "isomorphic-strings": {
       "difficulty": "Easy",
       "firstSolved": 1796494222000,
@@ -1245,22 +1277,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "first-missing-positive": {
-      "id": "41",
-      "title": "First Missing Positive",
-      "slug": "first-missing-positive",
-      "difficulty": "Hard",
+    "spiral-matrix": {
+      "id": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Hash Table"
+        "Matrix",
+        "Simulation"
       ],
-      "path": "0041-first-missing-positive",
-      "firstSolved": 1797925062000,
-      "lastSolved": 1797925062000,
+      "path": "0054-spiral-matrix",
+      "firstSolved": 1797926061000,
+      "lastSolved": 1797926061000,
       "langs": {
         "cpp": {
-          "hash": "cdaf142cb288b0d65626cda0c831e44dc4bb47fe4d39a07523bfd050ee9833c5",
-          "file": "first-missing-positive.cpp",
+          "hash": "f3ec273732e163878e2a7018cc0da6ccb706874b0626ce44bdf4d8883e734a76",
+          "file": "spiral-matrix.cpp",
           "label": "C++"
         }
       },
@@ -1268,12 +1301,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "15 ms",
-          "memory": "74.3 MB",
-          "runtimePct": 22.902099999999994,
-          "memoryPct": 86.40129999999999,
-          "ts": 1797925062000,
-          "submissionId": 2222403730
+          "runtime": "0 ms",
+          "memory": "9.4 MB",
+          "runtimePct": 100,
+          "memoryPct": 52.10509999999999,
+          "ts": 1797926061000,
+          "submissionId": 2222412683
         }
       ]
     }
@@ -1294,6 +1327,6 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 1
+    "2026-12-22": 2
   }
 }
