@@ -1211,6 +1211,39 @@
       ],
       "title": "Sort Colors"
     },
+    "spiral-matrix": {
+      "difficulty": "Medium",
+      "firstSolved": 1797926061000,
+      "id": "54",
+      "langs": {
+        "cpp": {
+          "file": "spiral-matrix.cpp",
+          "hash": "f3ec273732e163878e2a7018cc0da6ccb706874b0626ce44bdf4d8883e734a76",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797926061000,
+      "path": "0054-spiral-matrix",
+      "slug": "spiral-matrix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.4 MB",
+          "memoryPct": 52.10509999999999,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2222412683,
+          "ts": 1797926061000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "title": "Spiral Matrix"
+    },
     "squares-of-a-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1797495958000,
@@ -1277,23 +1310,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "spiral-matrix": {
-      "id": "54",
-      "title": "Spiral Matrix",
-      "slug": "spiral-matrix",
-      "difficulty": "Medium",
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Matrix",
-        "Simulation"
+        "Hash Table",
+        "String",
+        "Sorting"
       ],
-      "path": "0054-spiral-matrix",
-      "firstSolved": 1797926061000,
-      "lastSolved": 1797926061000,
+      "path": "0242-valid-anagram",
+      "firstSolved": 1797928604000,
+      "lastSolved": 1797928604000,
       "langs": {
         "cpp": {
-          "hash": "f3ec273732e163878e2a7018cc0da6ccb706874b0626ce44bdf4d8883e734a76",
-          "file": "spiral-matrix.cpp",
+          "hash": "6aa3ae4a71d38a42f6f28e9e9fb3ff341879f53d74a0db7fb6ac92c07c7df3b5",
+          "file": "valid-anagram.cpp",
           "label": "C++"
         }
       },
@@ -1301,12 +1334,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "9.4 MB",
-          "runtimePct": 100,
-          "memoryPct": 52.10509999999999,
-          "ts": 1797926061000,
-          "submissionId": 2222412683
+          "runtime": "3 ms",
+          "memory": "10.1 MB",
+          "runtimePct": 42.280199999999994,
+          "memoryPct": 5.729100000000011,
+          "ts": 1797928604000,
+          "submissionId": 2222437985
         }
       ]
     }
@@ -1327,6 +1360,6 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 2
+    "2026-12-22": 3
   }
 }
