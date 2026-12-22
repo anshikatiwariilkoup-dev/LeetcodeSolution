@@ -228,6 +228,39 @@
       ],
       "title": "Container With Most Water"
     },
+    "contains-duplicate": {
+      "difficulty": "Easy",
+      "firstSolved": 1797928547000,
+      "id": "217",
+      "langs": {
+        "cpp": {
+          "file": "contains-duplicate.cpp",
+          "hash": "95816fa952183da31202eee7da6607d72cf60d09c1f321e7b8c69f16bebbb694",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797928547000,
+      "path": "0217-contains-duplicate",
+      "slug": "contains-duplicate",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "114.7 MB",
+          "memoryPct": 19.706600000000225,
+          "runtime": "93 ms",
+          "runtimePct": 23.93230000000003,
+          "submissionId": 2222437407,
+          "ts": 1797928547000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "title": "Contains Duplicate"
+    },
     "delete-duplicate-emails": {
       "difficulty": "Easy",
       "firstSolved": 1796494044000,
@@ -1343,23 +1376,22 @@
       ],
       "title": "Valid Anagram"
     },
-    "contains-duplicate": {
-      "id": "217",
-      "title": "Contains Duplicate",
-      "slug": "contains-duplicate",
+    "two-sum": {
+      "id": "1",
+      "title": "Two Sum",
+      "slug": "two-sum",
       "difficulty": "Easy",
       "tags": [
         "Array",
-        "Hash Table",
-        "Sorting"
+        "Hash Table"
       ],
-      "path": "0217-contains-duplicate",
-      "firstSolved": 1797928547000,
-      "lastSolved": 1797928547000,
+      "path": "0001-two-sum",
+      "firstSolved": 1797928725000,
+      "lastSolved": 1797928725000,
       "langs": {
         "cpp": {
-          "hash": "95816fa952183da31202eee7da6607d72cf60d09c1f321e7b8c69f16bebbb694",
-          "file": "contains-duplicate.cpp",
+          "hash": "f948bbf12d4742fc89753e0c4be72d51a815c87f59443af4027ac31c83400616",
+          "file": "two-sum.cpp",
           "label": "C++"
         }
       },
@@ -1367,12 +1399,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "93 ms",
-          "memory": "114.7 MB",
-          "runtimePct": 23.93230000000003,
-          "memoryPct": 19.706600000000225,
-          "ts": 1797928547000,
-          "submissionId": 2222437407
+          "runtime": "43 ms",
+          "memory": "14 MB",
+          "runtimePct": 25.521599999999985,
+          "memoryPct": 87.07250000000009,
+          "ts": 1797928725000,
+          "submissionId": 2222439337
         }
       ]
     }
@@ -1393,6 +1425,6 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 4
+    "2026-12-22": 5
   }
 }
