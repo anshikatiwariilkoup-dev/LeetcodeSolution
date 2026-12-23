@@ -950,6 +950,39 @@
       ],
       "title": "Range Sum Query - Immutable"
     },
+    "ransom-note": {
+      "difficulty": "Easy",
+      "firstSolved": 1798015067000,
+      "id": "383",
+      "langs": {
+        "cpp": {
+          "file": "ransom-note.cpp",
+          "hash": "19529faddf409d1f9714ecc2cc18e6705fed4f1b50ed9ecbeaae99ea33fd7e97",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798015067000,
+      "path": "0383-ransom-note",
+      "slug": "ransom-note",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "12.9 MB",
+          "memoryPct": 9.113200000000024,
+          "runtime": "2 ms",
+          "runtimePct": 76.0506,
+          "submissionId": 2223162193,
+          "ts": 1798015067000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "title": "Ransom Note"
+    },
     "recover-binary-search-tree": {
       "difficulty": "Medium",
       "firstSolved": 1796579248000,
@@ -1408,23 +1441,24 @@
       ],
       "title": "Valid Anagram"
     },
-    "ransom-note": {
-      "id": "383",
-      "title": "Ransom Note",
-      "slug": "ransom-note",
-      "difficulty": "Easy",
+    "group-anagrams": {
+      "id": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "difficulty": "Medium",
       "tags": [
+        "Array",
         "Hash Table",
         "String",
-        "Counting"
+        "Sorting"
       ],
-      "path": "0383-ransom-note",
-      "firstSolved": 1798015067000,
-      "lastSolved": 1798015067000,
+      "path": "0049-group-anagrams",
+      "firstSolved": 1798015203000,
+      "lastSolved": 1798015203000,
       "langs": {
         "cpp": {
-          "hash": "19529faddf409d1f9714ecc2cc18e6705fed4f1b50ed9ecbeaae99ea33fd7e97",
-          "file": "ransom-note.cpp",
+          "hash": "7c10559c273baee95f413fde186aefd96c6e1ac5dc5f09dcfdecca306af81a2d",
+          "file": "group-anagrams.cpp",
           "label": "C++"
         }
       },
@@ -1432,12 +1466,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "12.9 MB",
-          "runtimePct": 76.0506,
-          "memoryPct": 9.113200000000024,
-          "ts": 1798015067000,
-          "submissionId": 2223162193
+          "runtime": "8 ms",
+          "memory": "21.1 MB",
+          "runtimePct": 99.76120000000002,
+          "memoryPct": 99.8738,
+          "ts": 1798015203000,
+          "submissionId": 2223163544
         }
       ]
     }
@@ -1459,6 +1493,6 @@
     "2026-12-20": 3,
     "2026-12-21": 2,
     "2026-12-22": 5,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
