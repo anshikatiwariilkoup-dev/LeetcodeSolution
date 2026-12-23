@@ -1276,6 +1276,42 @@
       ],
       "title": "Shuffle the Array"
     },
+    "sort-characters-by-frequency": {
+      "difficulty": "Medium",
+      "firstSolved": 1798037477000,
+      "id": "451",
+      "langs": {
+        "cpp": {
+          "file": "sort-characters-by-frequency.cpp",
+          "hash": "00069d0c62dce8161d6219803f003294fb9bdc61aa1a0cf0c9a03c1cc3b40640",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798037477000,
+      "path": "0451-sort-characters-by-frequency",
+      "slug": "sort-characters-by-frequency",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10.9 MB",
+          "memoryPct": 66.8689,
+          "runtime": "3 ms",
+          "runtimePct": 69.7775,
+          "submissionId": 2223375337,
+          "ts": 1798037477000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
+      ],
+      "title": "Sort Characters By Frequency"
+    },
     "sort-colors": {
       "difficulty": "Medium",
       "firstSolved": 1797615562000,
@@ -1513,26 +1549,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "sort-characters-by-frequency": {
-      "id": "451",
-      "title": "Sort Characters By Frequency",
-      "slug": "sort-characters-by-frequency",
+    "longest-consecutive-sequence": {
+      "id": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
       "difficulty": "Medium",
       "tags": [
+        "Array",
         "Hash Table",
-        "String",
-        "Sorting",
-        "Heap (Priority Queue)",
-        "Bucket Sort",
-        "Counting"
+        "Union-Find"
       ],
-      "path": "0451-sort-characters-by-frequency",
-      "firstSolved": 1798037477000,
-      "lastSolved": 1798037477000,
+      "path": "0128-longest-consecutive-sequence",
+      "firstSolved": 1798037671000,
+      "lastSolved": 1798037671000,
       "langs": {
         "cpp": {
-          "hash": "00069d0c62dce8161d6219803f003294fb9bdc61aa1a0cf0c9a03c1cc3b40640",
-          "file": "sort-characters-by-frequency.cpp",
+          "hash": "526da00be174dd3c16405bbe4bb8f8f9684cba512a173f3e6c75c2ceab4bd6d3",
+          "file": "longest-consecutive-sequence.cpp",
           "label": "C++"
         }
       },
@@ -1540,12 +1573,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "10.9 MB",
-          "runtimePct": 69.7775,
-          "memoryPct": 66.8689,
-          "ts": 1798037477000,
-          "submissionId": 2223375337
+          "runtime": "104 ms",
+          "memory": "88.8 MB",
+          "runtimePct": 16.762999999999884,
+          "memoryPct": 74.43719999999982,
+          "ts": 1798037671000,
+          "submissionId": 2223377506
         }
       ]
     }
@@ -1567,6 +1600,6 @@
     "2026-12-20": 3,
     "2026-12-21": 2,
     "2026-12-22": 5,
-    "2026-12-23": 4
+    "2026-12-23": 5
   }
 }
