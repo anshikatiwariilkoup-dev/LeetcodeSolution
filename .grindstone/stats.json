@@ -421,6 +421,40 @@
       ],
       "title": "First Missing Positive"
     },
+    "group-anagrams": {
+      "difficulty": "Medium",
+      "firstSolved": 1798015203000,
+      "id": "49",
+      "langs": {
+        "cpp": {
+          "file": "group-anagrams.cpp",
+          "hash": "7c10559c273baee95f413fde186aefd96c6e1ac5dc5f09dcfdecca306af81a2d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798015203000,
+      "path": "0049-group-anagrams",
+      "slug": "group-anagrams",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "21.1 MB",
+          "memoryPct": 99.8738,
+          "runtime": "8 ms",
+          "runtimePct": 99.76120000000002,
+          "submissionId": 2223163544,
+          "ts": 1798015203000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "title": "Group Anagrams"
+    },
     "isomorphic-strings": {
       "difficulty": "Easy",
       "firstSolved": 1796494222000,
@@ -1441,24 +1475,28 @@
       ],
       "title": "Valid Anagram"
     },
-    "group-anagrams": {
-      "id": "49",
-      "title": "Group Anagrams",
-      "slug": "group-anagrams",
+    "top-k-frequent-elements": {
+      "id": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Hash Table",
-        "String",
-        "Sorting"
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
       ],
-      "path": "0049-group-anagrams",
-      "firstSolved": 1798015203000,
-      "lastSolved": 1798015203000,
+      "path": "0347-top-k-frequent-elements",
+      "firstSolved": 1798016270000,
+      "lastSolved": 1798016270000,
       "langs": {
         "cpp": {
-          "hash": "7c10559c273baee95f413fde186aefd96c6e1ac5dc5f09dcfdecca306af81a2d",
-          "file": "group-anagrams.cpp",
+          "hash": "ee547c331653ae575f4512856e2c06a63e12c275172dc83be3b47524f8837a61",
+          "file": "top-k-frequent-elements.cpp",
           "label": "C++"
         }
       },
@@ -1466,12 +1504,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "8 ms",
-          "memory": "21.1 MB",
-          "runtimePct": 99.76120000000002,
-          "memoryPct": 99.8738,
-          "ts": 1798015203000,
-          "submissionId": 2223163544
+          "runtime": "1 ms",
+          "memory": "18 MB",
+          "runtimePct": 95.9148,
+          "memoryPct": 66.80859999999998,
+          "ts": 1798016270000,
+          "submissionId": 2223174658
         }
       ]
     }
@@ -1493,6 +1531,6 @@
     "2026-12-20": 3,
     "2026-12-21": 2,
     "2026-12-22": 5,
-    "2026-12-23": 2
+    "2026-12-23": 3
   }
 }
