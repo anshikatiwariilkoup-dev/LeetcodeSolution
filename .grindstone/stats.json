@@ -1310,6 +1310,38 @@
       ],
       "title": "Squares of a Sorted Array"
     },
+    "two-sum": {
+      "difficulty": "Easy",
+      "firstSolved": 1797928725000,
+      "id": "1",
+      "langs": {
+        "cpp": {
+          "file": "two-sum.cpp",
+          "hash": "f948bbf12d4742fc89753e0c4be72d51a815c87f59443af4027ac31c83400616",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797928725000,
+      "path": "0001-two-sum",
+      "slug": "two-sum",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14 MB",
+          "memoryPct": 87.07250000000009,
+          "runtime": "43 ms",
+          "runtimePct": 25.521599999999985,
+          "submissionId": 2222439337,
+          "ts": 1797928725000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table"
+      ],
+      "title": "Two Sum"
+    },
     "two-sum-ii-input-array-is-sorted": {
       "difficulty": "Medium",
       "firstSolved": 1797510317000,
@@ -1376,22 +1408,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "two-sum": {
-      "id": "1",
-      "title": "Two Sum",
-      "slug": "two-sum",
+    "ransom-note": {
+      "id": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Hash Table"
+        "Hash Table",
+        "String",
+        "Counting"
       ],
-      "path": "0001-two-sum",
-      "firstSolved": 1797928725000,
-      "lastSolved": 1797928725000,
+      "path": "0383-ransom-note",
+      "firstSolved": 1798015067000,
+      "lastSolved": 1798015067000,
       "langs": {
         "cpp": {
-          "hash": "f948bbf12d4742fc89753e0c4be72d51a815c87f59443af4027ac31c83400616",
-          "file": "two-sum.cpp",
+          "hash": "19529faddf409d1f9714ecc2cc18e6705fed4f1b50ed9ecbeaae99ea33fd7e97",
+          "file": "ransom-note.cpp",
           "label": "C++"
         }
       },
@@ -1399,12 +1432,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "43 ms",
-          "memory": "14 MB",
-          "runtimePct": 25.521599999999985,
-          "memoryPct": 87.07250000000009,
-          "ts": 1797928725000,
-          "submissionId": 2222439337
+          "runtime": "2 ms",
+          "memory": "12.9 MB",
+          "runtimePct": 76.0506,
+          "memoryPct": 9.113200000000024,
+          "ts": 1798015067000,
+          "submissionId": 2223162193
         }
       ]
     }
@@ -1425,6 +1458,7 @@
     "2026-12-19": 2,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 5
+    "2026-12-22": 5,
+    "2026-12-23": 1
   }
 }
