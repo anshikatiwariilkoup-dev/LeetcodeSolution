@@ -521,6 +521,39 @@
       ],
       "title": "Linked List Cycle"
     },
+    "longest-consecutive-sequence": {
+      "difficulty": "Medium",
+      "firstSolved": 1798037671000,
+      "id": "128",
+      "langs": {
+        "cpp": {
+          "file": "longest-consecutive-sequence.cpp",
+          "hash": "526da00be174dd3c16405bbe4bb8f8f9684cba512a173f3e6c75c2ceab4bd6d3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798037671000,
+      "path": "0128-longest-consecutive-sequence",
+      "slug": "longest-consecutive-sequence",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "88.8 MB",
+          "memoryPct": 74.43719999999982,
+          "runtime": "104 ms",
+          "runtimePct": 16.762999999999884,
+          "submissionId": 2223377506,
+          "ts": 1798037671000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "title": "Longest Consecutive Sequence"
+    },
     "longest-substring-without-repeating-characters": {
       "difficulty": "Medium",
       "firstSolved": 1797615650000,
@@ -1549,23 +1582,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "longest-consecutive-sequence": {
-      "id": "128",
-      "title": "Longest Consecutive Sequence",
-      "slug": "longest-consecutive-sequence",
+    "subarray-sum-equals-k": {
+      "id": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Hash Table",
-        "Union-Find"
+        "Prefix Sum"
       ],
-      "path": "0128-longest-consecutive-sequence",
-      "firstSolved": 1798037671000,
-      "lastSolved": 1798037671000,
+      "path": "0560-subarray-sum-equals-k",
+      "firstSolved": 1798103714000,
+      "lastSolved": 1798103714000,
       "langs": {
         "cpp": {
-          "hash": "526da00be174dd3c16405bbe4bb8f8f9684cba512a173f3e6c75c2ceab4bd6d3",
-          "file": "longest-consecutive-sequence.cpp",
+          "hash": "5306cd6b6f7fd00807f330a80485c1810757dc64d33e6a1910b59ea9ab0f2fa2",
+          "file": "subarray-sum-equals-k.cpp",
           "label": "C++"
         }
       },
@@ -1573,12 +1606,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "104 ms",
-          "memory": "88.8 MB",
-          "runtimePct": 16.762999999999884,
-          "memoryPct": 74.43719999999982,
-          "ts": 1798037671000,
-          "submissionId": 2223377506
+          "runtime": "47 ms",
+          "memory": "45.2 MB",
+          "runtimePct": 47.44440000000006,
+          "memoryPct": 71.70340000000007,
+          "ts": 1798103714000,
+          "submissionId": 2223874897
         }
       ]
     }
@@ -1600,6 +1633,7 @@
     "2026-12-20": 3,
     "2026-12-21": 2,
     "2026-12-22": 5,
-    "2026-12-23": 5
+    "2026-12-23": 5,
+    "2026-12-24": 1
   }
 }
