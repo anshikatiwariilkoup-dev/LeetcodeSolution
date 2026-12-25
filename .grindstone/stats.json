@@ -261,6 +261,41 @@
       ],
       "title": "Contains Duplicate"
     },
+    "continuous-subarray-sum": {
+      "difficulty": "Medium",
+      "firstSolved": 1798128219000,
+      "id": "523",
+      "langs": {
+        "cpp": {
+          "file": "continuous-subarray-sum.cpp",
+          "hash": "42dead99789b1b540bc25c980607def77b275d6dde1ae48491ee3e05818bceb3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798128219000,
+      "path": "0523-continuous-subarray-sum",
+      "slug": "continuous-subarray-sum",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "146.3 MB",
+          "memoryPct": 70.81189999999994,
+          "runtime": "91 ms",
+          "runtimePct": 34.404199999999975,
+          "submissionId": 2224094265,
+          "ts": 1798128219000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Prefix Sum",
+        "Pigeonhole Principle"
+      ],
+      "title": "Continuous Subarray Sum"
+    },
     "delete-duplicate-emails": {
       "difficulty": "Easy",
       "firstSolved": 1796494044000,
@@ -1615,25 +1650,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "continuous-subarray-sum": {
-      "id": "523",
-      "title": "Continuous Subarray Sum",
-      "slug": "continuous-subarray-sum",
+    "contiguous-array": {
+      "id": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Hash Table",
-        "Math",
-        "Prefix Sum",
-        "Pigeonhole Principle"
+        "Prefix Sum"
       ],
-      "path": "0523-continuous-subarray-sum",
-      "firstSolved": 1798128219000,
-      "lastSolved": 1798128219000,
+      "path": "0525-contiguous-array",
+      "firstSolved": 1798206053000,
+      "lastSolved": 1798206053000,
       "langs": {
         "cpp": {
-          "hash": "42dead99789b1b540bc25c980607def77b275d6dde1ae48491ee3e05818bceb3",
-          "file": "continuous-subarray-sum.cpp",
+          "hash": "9862c21f3ca51ccea8f6f5c94d230f153f4803c8b8407aed1fb9088d67b7443e",
+          "file": "contiguous-array.cpp",
           "label": "C++"
         }
       },
@@ -1641,12 +1674,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "91 ms",
-          "memory": "146.3 MB",
-          "runtimePct": 34.404199999999975,
-          "memoryPct": 70.81189999999994,
-          "ts": 1798128219000,
-          "submissionId": 2224094265
+          "runtime": "28 ms",
+          "memory": "88 MB",
+          "runtimePct": 30.17420000000002,
+          "memoryPct": 85.21570000000006,
+          "ts": 1798206053000,
+          "submissionId": 2224584054
         }
       ]
     }
@@ -1669,6 +1702,7 @@
     "2026-12-21": 2,
     "2026-12-22": 5,
     "2026-12-23": 5,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   }
 }
