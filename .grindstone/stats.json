@@ -1054,6 +1054,40 @@
       ],
       "title": "Next Permutation"
     },
+    "permutation-in-string": {
+      "difficulty": "Medium",
+      "firstSolved": 1798271711000,
+      "id": "567",
+      "langs": {
+        "cpp": {
+          "file": "permutation-in-string.cpp",
+          "hash": "035369f61701fd98cb908bfc3f31961bc02d0b2f5044ce24b6867447ae1c0673",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798271711000,
+      "path": "0567-permutation-in-string",
+      "slug": "permutation-in-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.8 MB",
+          "memoryPct": 93.1671,
+          "runtime": "2 ms",
+          "runtimePct": 75.212,
+          "submissionId": 2225023532,
+          "ts": 1798271711000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "Two Pointers",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Permutation in String"
+    },
     "product-of-array-except-self": {
       "difficulty": "Medium",
       "firstSolved": 1796227646000,
@@ -1781,24 +1815,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "permutation-in-string": {
-      "id": "567",
-      "title": "Permutation in String",
-      "slug": "permutation-in-string",
+    "longest-repeating-character-replacement": {
+      "id": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
       "difficulty": "Medium",
       "tags": [
         "Hash Table",
-        "Two Pointers",
         "String",
         "Sliding Window"
       ],
-      "path": "0567-permutation-in-string",
-      "firstSolved": 1798271711000,
-      "lastSolved": 1798271711000,
+      "path": "0424-longest-repeating-character-replacement",
+      "firstSolved": 1798289277000,
+      "lastSolved": 1798289277000,
       "langs": {
         "cpp": {
-          "hash": "035369f61701fd98cb908bfc3f31961bc02d0b2f5044ce24b6867447ae1c0673",
-          "file": "permutation-in-string.cpp",
+          "hash": "9464ca92d154b7d09b4f423637abd8335698dc3efa16a20852f19d069cfa0def",
+          "file": "longest-repeating-character-replacement.cpp",
           "label": "C++"
         }
       },
@@ -1806,12 +1839,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "9.8 MB",
-          "runtimePct": 75.212,
-          "memoryPct": 93.1671,
-          "ts": 1798271711000,
-          "submissionId": 2225023532
+          "runtime": "1 ms",
+          "memory": "10.9 MB",
+          "runtimePct": 94.5917,
+          "memoryPct": 68.74520000000001,
+          "ts": 1798289277000,
+          "submissionId": 2225176858
         }
       ]
     }
@@ -1836,6 +1869,6 @@
     "2026-12-23": 5,
     "2026-12-24": 2,
     "2026-12-25": 3,
-    "2026-12-26": 2
+    "2026-12-26": 3
   }
 }
