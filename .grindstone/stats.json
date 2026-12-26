@@ -489,6 +489,40 @@
       ],
       "title": "First Missing Positive"
     },
+    "first-unique-character-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1798271161000,
+      "id": "387",
+      "langs": {
+        "cpp": {
+          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "6ebab5d88347422c252d6c1b70911e93c7f3fc9581552ecdcf85f91b724d7fda",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798271161000,
+      "path": "0387-first-unique-character-in-a-string",
+      "slug": "first-unique-character-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14.4 MB",
+          "memoryPct": 96.69280000000002,
+          "runtime": "13 ms",
+          "runtimePct": 44.70160000000001,
+          "submissionId": 2225018514,
+          "ts": 1798271161000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "title": "First Unique Character in a String"
+    },
     "group-anagrams": {
       "difficulty": "Medium",
       "firstSolved": 1798015203000,
@@ -1747,24 +1781,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "first-unique-character-in-a-string": {
-      "id": "387",
-      "title": "First Unique Character in a String",
-      "slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
+    "permutation-in-string": {
+      "id": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "difficulty": "Medium",
       "tags": [
         "Hash Table",
+        "Two Pointers",
         "String",
-        "Queue",
-        "Counting"
+        "Sliding Window"
       ],
-      "path": "0387-first-unique-character-in-a-string",
-      "firstSolved": 1798271161000,
-      "lastSolved": 1798271161000,
+      "path": "0567-permutation-in-string",
+      "firstSolved": 1798271711000,
+      "lastSolved": 1798271711000,
       "langs": {
         "cpp": {
-          "hash": "6ebab5d88347422c252d6c1b70911e93c7f3fc9581552ecdcf85f91b724d7fda",
-          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "035369f61701fd98cb908bfc3f31961bc02d0b2f5044ce24b6867447ae1c0673",
+          "file": "permutation-in-string.cpp",
           "label": "C++"
         }
       },
@@ -1772,12 +1806,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "13 ms",
-          "memory": "14.4 MB",
-          "runtimePct": 44.70160000000001,
-          "memoryPct": 96.69280000000002,
-          "ts": 1798271161000,
-          "submissionId": 2225018514
+          "runtime": "2 ms",
+          "memory": "9.8 MB",
+          "runtimePct": 75.212,
+          "memoryPct": 93.1671,
+          "ts": 1798271711000,
+          "submissionId": 2225023532
         }
       ]
     }
@@ -1802,6 +1836,6 @@
     "2026-12-23": 5,
     "2026-12-24": 2,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 2
   }
 }
