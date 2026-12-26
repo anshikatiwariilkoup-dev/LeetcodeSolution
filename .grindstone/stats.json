@@ -1716,21 +1716,55 @@
       "title": "Valid Anagram"
     },
     "valid-palindrome": {
-      "id": "125",
-      "title": "Valid Palindrome",
-      "slug": "valid-palindrome",
       "difficulty": "Easy",
+      "firstSolved": 1798206932000,
+      "id": "125",
+      "langs": {
+        "cpp": {
+          "file": "valid-palindrome.cpp",
+          "hash": "5ca2b79b280c60d5d9e939802d0f89f552cdc7aacc4e3deb2684a45abc0df8c6",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798206932000,
+      "path": "0125-valid-palindrome",
+      "slug": "valid-palindrome",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.9 MB",
+          "memoryPct": 36.749300000000005,
+          "runtime": "1 ms",
+          "runtimePct": 78.80420000000001,
+          "submissionId": 2224592290,
+          "ts": 1798206932000
+        }
+      ],
       "tags": [
         "Two Pointers",
         "String"
       ],
-      "path": "0125-valid-palindrome",
-      "firstSolved": 1798206932000,
-      "lastSolved": 1798206932000,
+      "title": "Valid Palindrome"
+    },
+    "first-unique-character-in-a-string": {
+      "id": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "path": "0387-first-unique-character-in-a-string",
+      "firstSolved": 1798271161000,
+      "lastSolved": 1798271161000,
       "langs": {
         "cpp": {
-          "hash": "5ca2b79b280c60d5d9e939802d0f89f552cdc7aacc4e3deb2684a45abc0df8c6",
-          "file": "valid-palindrome.cpp",
+          "hash": "6ebab5d88347422c252d6c1b70911e93c7f3fc9581552ecdcf85f91b724d7fda",
+          "file": "first-unique-character-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -1738,12 +1772,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "9.9 MB",
-          "runtimePct": 78.80420000000001,
-          "memoryPct": 36.749300000000005,
-          "ts": 1798206932000,
-          "submissionId": 2224592290
+          "runtime": "13 ms",
+          "memory": "14.4 MB",
+          "runtimePct": 44.70160000000001,
+          "memoryPct": 96.69280000000002,
+          "ts": 1798271161000,
+          "submissionId": 2225018514
         }
       ]
     }
@@ -1767,6 +1801,7 @@
     "2026-12-22": 5,
     "2026-12-23": 5,
     "2026-12-24": 2,
-    "2026-12-25": 3
+    "2026-12-25": 3,
+    "2026-12-26": 1
   }
 }
