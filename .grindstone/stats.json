@@ -656,6 +656,39 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-repeating-character-replacement": {
+      "difficulty": "Medium",
+      "firstSolved": 1798289277000,
+      "id": "424",
+      "langs": {
+        "cpp": {
+          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "9464ca92d154b7d09b4f423637abd8335698dc3efa16a20852f19d069cfa0def",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798289277000,
+      "path": "0424-longest-repeating-character-replacement",
+      "slug": "longest-repeating-character-replacement",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10.9 MB",
+          "memoryPct": 68.74520000000001,
+          "runtime": "1 ms",
+          "runtimePct": 94.5917,
+          "submissionId": 2225176858,
+          "ts": 1798289277000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Repeating Character Replacement"
+    },
     "longest-substring-without-repeating-characters": {
       "difficulty": "Medium",
       "firstSolved": 1797615650000,
@@ -1815,23 +1848,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-repeating-character-replacement": {
-      "id": "424",
-      "title": "Longest Repeating Character Replacement",
-      "slug": "longest-repeating-character-replacement",
+    "longest-palindromic-substring": {
+      "id": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
       "difficulty": "Medium",
       "tags": [
-        "Hash Table",
+        "Two Pointers",
         "String",
-        "Sliding Window"
+        "Dynamic Programming",
+        "Manacher"
       ],
-      "path": "0424-longest-repeating-character-replacement",
-      "firstSolved": 1798289277000,
-      "lastSolved": 1798289277000,
+      "path": "0005-longest-palindromic-substring",
+      "firstSolved": 1798365285000,
+      "lastSolved": 1798365285000,
       "langs": {
         "cpp": {
-          "hash": "9464ca92d154b7d09b4f423637abd8335698dc3efa16a20852f19d069cfa0def",
-          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "3b134fd2b711b385719a7d43536342d0cd33c80951123e6a4157b0ef63fbaec4",
+          "file": "longest-palindromic-substring.cpp",
           "label": "C++"
         }
       },
@@ -1839,12 +1873,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "10.9 MB",
-          "runtimePct": 94.5917,
-          "memoryPct": 68.74520000000001,
-          "ts": 1798289277000,
-          "submissionId": 2225176858
+          "runtime": "19 ms",
+          "memory": "18.5 MB",
+          "runtimePct": 35.9505,
+          "memoryPct": 27.0021,
+          "ts": 1798365285000,
+          "submissionId": 2225832677
         }
       ]
     }
@@ -1869,6 +1903,7 @@
     "2026-12-23": 5,
     "2026-12-24": 2,
     "2026-12-25": 3,
-    "2026-12-26": 3
+    "2026-12-26": 3,
+    "2026-12-27": 1
   }
 }
