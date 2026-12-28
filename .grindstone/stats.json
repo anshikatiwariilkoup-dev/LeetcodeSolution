@@ -1121,6 +1121,39 @@
       ],
       "title": "Next Permutation"
     },
+    "palindromic-substrings": {
+      "difficulty": "Medium",
+      "firstSolved": 1798389885000,
+      "id": "647",
+      "langs": {
+        "cpp": {
+          "file": "palindromic-substrings.cpp",
+          "hash": "d49f912a33334acfcdf7d3c2f6bf14af3f00358a66880d21ccd77fc67b37e60a",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798389885000,
+      "path": "0647-palindromic-substrings",
+      "slug": "palindromic-substrings",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "8.5 MB",
+          "memoryPct": 65.90610000000001,
+          "runtime": "4 ms",
+          "runtimePct": 59.3873,
+          "submissionId": 2226077519,
+          "ts": 1798389885000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ],
+      "title": "Palindromic Substrings"
+    },
     "permutation-in-string": {
       "difficulty": "Medium",
       "firstSolved": 1798271711000,
@@ -1882,23 +1915,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "palindromic-substrings": {
-      "id": "647",
-      "title": "Palindromic Substrings",
-      "slug": "palindromic-substrings",
-      "difficulty": "Medium",
+    "valid-palindrome-ii": {
+      "id": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "difficulty": "Easy",
       "tags": [
         "Two Pointers",
         "String",
-        "Dynamic Programming"
+        "Greedy"
       ],
-      "path": "0647-palindromic-substrings",
-      "firstSolved": 1798389885000,
-      "lastSolved": 1798389885000,
+      "path": "0680-valid-palindrome-ii",
+      "firstSolved": 1798469616000,
+      "lastSolved": 1798469616000,
       "langs": {
         "cpp": {
-          "hash": "d49f912a33334acfcdf7d3c2f6bf14af3f00358a66880d21ccd77fc67b37e60a",
-          "file": "palindromic-substrings.cpp",
+          "hash": "82be4d8eb493267aa535f6ed253f6c63755a136d19bed305cdbbb37bffe38f56",
+          "file": "valid-palindrome-ii.cpp",
           "label": "C++"
         }
       },
@@ -1906,12 +1939,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "4 ms",
-          "memory": "8.5 MB",
-          "runtimePct": 59.3873,
-          "memoryPct": 65.90610000000001,
-          "ts": 1798389885000,
-          "submissionId": 2226077519
+          "runtime": "9 ms",
+          "memory": "26.6 MB",
+          "runtimePct": 32.930899999999994,
+          "memoryPct": 28.673999999999992,
+          "ts": 1798469616000,
+          "submissionId": 2226723025
         }
       ]
     }
@@ -1937,6 +1970,7 @@
     "2026-12-24": 2,
     "2026-12-25": 3,
     "2026-12-26": 3,
-    "2026-12-27": 2
+    "2026-12-27": 2,
+    "2026-12-28": 1
   }
 }
