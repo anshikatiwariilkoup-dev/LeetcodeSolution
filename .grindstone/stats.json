@@ -1916,22 +1916,55 @@
       "title": "Valid Palindrome"
     },
     "valid-palindrome-ii": {
-      "id": "680",
-      "title": "Valid Palindrome II",
-      "slug": "valid-palindrome-ii",
       "difficulty": "Easy",
+      "firstSolved": 1798469616000,
+      "id": "680",
+      "langs": {
+        "cpp": {
+          "file": "valid-palindrome-ii.cpp",
+          "hash": "82be4d8eb493267aa535f6ed253f6c63755a136d19bed305cdbbb37bffe38f56",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798469616000,
+      "path": "0680-valid-palindrome-ii",
+      "slug": "valid-palindrome-ii",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "26.6 MB",
+          "memoryPct": 28.673999999999992,
+          "runtime": "9 ms",
+          "runtimePct": 32.930899999999994,
+          "submissionId": 2226723025,
+          "ts": 1798469616000
+        }
+      ],
       "tags": [
         "Two Pointers",
         "String",
         "Greedy"
       ],
-      "path": "0680-valid-palindrome-ii",
-      "firstSolved": 1798469616000,
-      "lastSolved": 1798469616000,
+      "title": "Valid Palindrome II"
+    },
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "path": "0014-longest-common-prefix",
+      "firstSolved": 1798469944000,
+      "lastSolved": 1798469944000,
       "langs": {
         "cpp": {
-          "hash": "82be4d8eb493267aa535f6ed253f6c63755a136d19bed305cdbbb37bffe38f56",
-          "file": "valid-palindrome-ii.cpp",
+          "hash": "101aa60c586504e32f82632b5ebc446c1dffca90fd1df238a0f69eebee3ec85e",
+          "file": "longest-common-prefix.cpp",
           "label": "C++"
         }
       },
@@ -1939,12 +1972,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "9 ms",
-          "memory": "26.6 MB",
-          "runtimePct": 32.930899999999994,
-          "memoryPct": 28.673999999999992,
-          "ts": 1798469616000,
-          "submissionId": 2226723025
+          "runtime": "0 ms",
+          "memory": "11.8 MB",
+          "runtimePct": 100,
+          "memoryPct": 40.719,
+          "ts": 1798469944000,
+          "submissionId": 2226727178
         }
       ]
     }
@@ -1971,6 +2004,6 @@
     "2026-12-25": 3,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 1
+    "2026-12-28": 2
   }
 }
