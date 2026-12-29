@@ -1488,6 +1488,40 @@
       ],
       "title": "Repeated DNA Sequences"
     },
+    "repeated-substring-pattern": {
+      "difficulty": "Easy",
+      "firstSolved": 1798537477000,
+      "id": "459",
+      "langs": {
+        "cpp": {
+          "file": "repeated-substring-pattern.cpp",
+          "hash": "fc49127f76108c226f1d759f6ed80418e50e220dc4725ae77b4880c4e74c3cc9",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798537477000,
+      "path": "0459-repeated-substring-pattern",
+      "slug": "repeated-substring-pattern",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "94.7 MB",
+          "memoryPct": 10.699200000000012,
+          "runtime": "48 ms",
+          "runtimePct": 28.806500000000003,
+          "submissionId": 2227297892,
+          "ts": 1798537477000
+        }
+      ],
+      "tags": [
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm"
+      ],
+      "title": "Repeated Substring Pattern"
+    },
     "reverse-string": {
       "difficulty": "Easy",
       "firstSolved": 1798206832000,
@@ -2052,24 +2086,26 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "repeated-substring-pattern": {
-      "id": "459",
-      "title": "Repeated Substring Pattern",
-      "slug": "repeated-substring-pattern",
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
       "difficulty": "Easy",
       "tags": [
+        "Two Pointers",
         "String",
         "String Matching",
         "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm"
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0459-repeated-substring-pattern",
-      "firstSolved": 1798537477000,
-      "lastSolved": 1798537477000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "firstSolved": 1798549081000,
+      "lastSolved": 1798549081000,
       "langs": {
         "cpp": {
-          "hash": "fc49127f76108c226f1d759f6ed80418e50e220dc4725ae77b4880c4e74c3cc9",
-          "file": "repeated-substring-pattern.cpp",
+          "hash": "427fec7376bbe87d7fb4f05f5623f2d752cfb81cec28837dcc33a3f3e6b28415",
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -2077,12 +2113,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "48 ms",
-          "memory": "94.7 MB",
-          "runtimePct": 28.806500000000003,
-          "memoryPct": 10.699200000000012,
-          "ts": 1798537477000,
-          "submissionId": 2227297892
+          "runtime": "2 ms",
+          "memory": "9.3 MB",
+          "runtimePct": 15.057300000000005,
+          "memoryPct": 17.195600000000013,
+          "ts": 1798549081000,
+          "submissionId": 2227408612
         }
       ]
     }
@@ -2110,6 +2146,6 @@
     "2026-12-26": 3,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 3
+    "2026-12-29": 4
   }
 }
