@@ -623,6 +623,39 @@
       ],
       "title": "Linked List Cycle"
     },
+    "longest-common-prefix": {
+      "difficulty": "Easy",
+      "firstSolved": 1798469944000,
+      "id": "14",
+      "langs": {
+        "cpp": {
+          "file": "longest-common-prefix.cpp",
+          "hash": "101aa60c586504e32f82632b5ebc446c1dffca90fd1df238a0f69eebee3ec85e",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798469944000,
+      "path": "0014-longest-common-prefix",
+      "slug": "longest-common-prefix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.8 MB",
+          "memoryPct": 40.719,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2226727178,
+          "ts": 1798469944000
+        }
+      ],
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "title": "Longest Common Prefix"
+    },
     "longest-consecutive-sequence": {
       "difficulty": "Medium",
       "firstSolved": 1798037671000,
@@ -1948,23 +1981,23 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "longest-common-prefix": {
-      "id": "14",
-      "title": "Longest Common Prefix",
-      "slug": "longest-common-prefix",
-      "difficulty": "Easy",
+    "minimum-window-substring": {
+      "id": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "difficulty": "Hard",
       "tags": [
-        "Array",
+        "Hash Table",
         "String",
-        "Trie"
+        "Sliding Window"
       ],
-      "path": "0014-longest-common-prefix",
-      "firstSolved": 1798469944000,
-      "lastSolved": 1798469944000,
+      "path": "0076-minimum-window-substring",
+      "firstSolved": 1798532296000,
+      "lastSolved": 1798532296000,
       "langs": {
         "cpp": {
-          "hash": "101aa60c586504e32f82632b5ebc446c1dffca90fd1df238a0f69eebee3ec85e",
-          "file": "longest-common-prefix.cpp",
+          "hash": "be1e6001757f18fc361092885f3dc34936631ef7e5ac0992ddab21ab7b7393ba",
+          "file": "minimum-window-substring.cpp",
           "label": "C++"
         }
       },
@@ -1972,12 +2005,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "11.8 MB",
-          "runtimePct": 100,
-          "memoryPct": 40.719,
-          "ts": 1798469944000,
-          "submissionId": 2226727178
+          "runtime": "13 ms",
+          "memory": "11.6 MB",
+          "runtimePct": 33.796099999999996,
+          "memoryPct": 19.182699999999976,
+          "ts": 1798532296000,
+          "submissionId": 2227239291
         }
       ]
     }
@@ -2004,6 +2037,7 @@
     "2026-12-25": 3,
     "2026-12-26": 3,
     "2026-12-27": 2,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 1
   }
 }
