@@ -1054,6 +1054,39 @@
       ],
       "title": "Minimum Size Subarray Sum"
     },
+    "minimum-window-substring": {
+      "difficulty": "Hard",
+      "firstSolved": 1798532296000,
+      "id": "76",
+      "langs": {
+        "cpp": {
+          "file": "minimum-window-substring.cpp",
+          "hash": "be1e6001757f18fc361092885f3dc34936631ef7e5ac0992ddab21ab7b7393ba",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798532296000,
+      "path": "0076-minimum-window-substring",
+      "slug": "minimum-window-substring",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.6 MB",
+          "memoryPct": 19.182699999999976,
+          "runtime": "13 ms",
+          "runtimePct": 33.796099999999996,
+          "submissionId": 2227239291,
+          "ts": 1798532296000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Minimum Window Substring"
+    },
     "missing-number": {
       "difficulty": "Easy",
       "firstSolved": 1797863769000,
@@ -1981,23 +2014,28 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "minimum-window-substring": {
-      "id": "76",
-      "title": "Minimum Window Substring",
-      "slug": "minimum-window-substring",
-      "difficulty": "Hard",
+    "repeated-dna-sequences": {
+      "id": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "difficulty": "Medium",
       "tags": [
         "Hash Table",
         "String",
-        "Sliding Window"
+        "Bit Manipulation",
+        "Sliding Window",
+        "Rolling Hash",
+        "Hash Function",
+        "Z Algorithm",
+        "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0076-minimum-window-substring",
-      "firstSolved": 1798532296000,
-      "lastSolved": 1798532296000,
+      "path": "0187-repeated-dna-sequences",
+      "firstSolved": 1798536449000,
+      "lastSolved": 1798536449000,
       "langs": {
         "cpp": {
-          "hash": "be1e6001757f18fc361092885f3dc34936631ef7e5ac0992ddab21ab7b7393ba",
-          "file": "minimum-window-substring.cpp",
+          "hash": "c0b14ee0d9a2766aeb53d99ad90a2d92b949efa57c76f29dd566172112279ba7",
+          "file": "repeated-dna-sequences.cpp",
           "label": "C++"
         }
       },
@@ -2005,12 +2043,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "13 ms",
-          "memory": "11.6 MB",
-          "runtimePct": 33.796099999999996,
-          "memoryPct": 19.182699999999976,
-          "ts": 1798532296000,
-          "submissionId": 2227239291
+          "runtime": "1441 ms",
+          "memory": "450.9 MB",
+          "runtimePct": 55.69710000000101,
+          "memoryPct": 34.74560000000067,
+          "ts": 1798536449000,
+          "submissionId": 2227286059
         }
       ]
     }
@@ -2038,6 +2076,6 @@
     "2026-12-26": 3,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 2
   }
 }
