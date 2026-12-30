@@ -1752,6 +1752,39 @@
       ],
       "title": "Running Sum of 1d Array"
     },
+    "search-a-2d-matrix": {
+      "difficulty": "Medium",
+      "firstSolved": 1798639759000,
+      "id": "74",
+      "langs": {
+        "cpp": {
+          "file": "search-a-2d-matrix.cpp",
+          "hash": "acf9d2e5740733c567f5976434ef04b27cbbd9773545604f5632e12e8246f213",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798639759000,
+      "path": "0074-search-a-2d-matrix",
+      "slug": "search-a-2d-matrix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "13.1 MB",
+          "memoryPct": 81.54439999999998,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2228210221,
+          "ts": 1798639759000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Matrix"
+      ],
+      "title": "Search a 2D Matrix"
+    },
     "search-insert-position": {
       "difficulty": "Easy",
       "firstSolved": 1798625250000,
@@ -2186,23 +2219,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "search-a-2d-matrix": {
-      "id": "74",
-      "title": "Search a 2D Matrix",
-      "slug": "search-a-2d-matrix",
-      "difficulty": "Medium",
+    "first-bad-version": {
+      "id": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
         "Binary Search",
-        "Matrix"
+        "Interactive"
       ],
-      "path": "0074-search-a-2d-matrix",
-      "firstSolved": 1798639759000,
-      "lastSolved": 1798639759000,
+      "path": "0278-first-bad-version",
+      "firstSolved": 1798639798000,
+      "lastSolved": 1798639798000,
       "langs": {
         "cpp": {
-          "hash": "acf9d2e5740733c567f5976434ef04b27cbbd9773545604f5632e12e8246f213",
-          "file": "search-a-2d-matrix.cpp",
+          "hash": "e2b5c62989e9632453c1f6c569bcd0518312165da53785751bf423ab3809fdca",
+          "file": "first-bad-version.cpp",
           "label": "C++"
         }
       },
@@ -2210,12 +2242,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "13.1 MB",
-          "runtimePct": 100,
-          "memoryPct": 81.54439999999998,
-          "ts": 1798639759000,
-          "submissionId": 2228210221
+          "runtime": "1 ms",
+          "memory": "7.9 MB",
+          "runtimePct": 58.4026,
+          "memoryPct": 67.2211,
+          "ts": 1798639798000,
+          "submissionId": 2228210653
         }
       ]
     }
@@ -2244,6 +2276,6 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 4,
-    "2026-12-30": 3
+    "2026-12-30": 4
   }
 }
