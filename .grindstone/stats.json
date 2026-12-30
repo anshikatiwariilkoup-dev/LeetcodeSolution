@@ -131,6 +131,38 @@
       ],
       "title": "Best Time to Buy and Sell Stock II"
     },
+    "binary-search": {
+      "difficulty": "Easy",
+      "firstSolved": 1798615965000,
+      "id": "704",
+      "langs": {
+        "cpp": {
+          "file": "binary-search.cpp",
+          "hash": "3a09d4b496ca81c3c9c6142ccb934237fd0b923126e4ef58259686385be381e8",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798615965000,
+      "path": "0704-binary-search",
+      "slug": "binary-search",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "31.3 MB",
+          "memoryPct": 50.035,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2227969054,
+          "ts": 1798615965000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Binary Search"
+    },
     "build-array-from-permutation": {
       "difficulty": "Easy",
       "firstSolved": 1796048817000,
@@ -2122,22 +2154,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "binary-search": {
-      "id": "704",
-      "title": "Binary Search",
-      "slug": "binary-search",
+    "search-insert-position": {
+      "id": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
       "difficulty": "Easy",
       "tags": [
         "Array",
         "Binary Search"
       ],
-      "path": "0704-binary-search",
-      "firstSolved": 1798615965000,
-      "lastSolved": 1798615965000,
+      "path": "0035-search-insert-position",
+      "firstSolved": 1798625250000,
+      "lastSolved": 1798625250000,
       "langs": {
         "cpp": {
-          "hash": "3a09d4b496ca81c3c9c6142ccb934237fd0b923126e4ef58259686385be381e8",
-          "file": "binary-search.cpp",
+          "hash": "e1552ea74c99f6201a74e94df55a057454ff3603d411ff2f4070bc332ed32dd9",
+          "file": "search-insert-position.cpp",
           "label": "C++"
         }
       },
@@ -2146,11 +2178,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "31.3 MB",
+          "memory": "13.6 MB",
           "runtimePct": 100,
-          "memoryPct": 50.035,
-          "ts": 1798615965000,
-          "submissionId": 2227969054
+          "memoryPct": 27.708999999999975,
+          "ts": 1798625250000,
+          "submissionId": 2228067087
         }
       ]
     }
@@ -2179,6 +2211,6 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 4,
-    "2026-12-30": 1
+    "2026-12-30": 2
   }
 }
