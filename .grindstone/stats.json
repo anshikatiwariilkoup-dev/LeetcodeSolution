@@ -457,6 +457,42 @@
       ],
       "title": "Find Pivot Index"
     },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1798549081000,
+      "id": "28",
+      "langs": {
+        "cpp": {
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "427fec7376bbe87d7fb4f05f5623f2d752cfb81cec28837dcc33a3f3e6b28415",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798549081000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.3 MB",
+          "memoryPct": 17.195600000000013,
+          "runtime": "2 ms",
+          "runtimePct": 15.057300000000005,
+          "submissionId": 2227408612,
+          "ts": 1798549081000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "title": "Find the Index of the First Occurrence in a String"
+    },
     "first-missing-positive": {
       "difficulty": "Hard",
       "firstSolved": 1797925062000,
@@ -2086,26 +2122,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "find-the-index-of-the-first-occurrence-in-a-string": {
-      "id": "28",
-      "title": "Find the Index of the First Occurrence in a String",
-      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+    "binary-search": {
+      "id": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
       "difficulty": "Easy",
       "tags": [
-        "Two Pointers",
-        "String",
-        "String Matching",
-        "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm",
-        "Boyer–Moore String-Search Algorithm"
+        "Array",
+        "Binary Search"
       ],
-      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
-      "firstSolved": 1798549081000,
-      "lastSolved": 1798549081000,
+      "path": "0704-binary-search",
+      "firstSolved": 1798615965000,
+      "lastSolved": 1798615965000,
       "langs": {
         "cpp": {
-          "hash": "427fec7376bbe87d7fb4f05f5623f2d752cfb81cec28837dcc33a3f3e6b28415",
-          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "3a09d4b496ca81c3c9c6142ccb934237fd0b923126e4ef58259686385be381e8",
+          "file": "binary-search.cpp",
           "label": "C++"
         }
       },
@@ -2113,12 +2145,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "9.3 MB",
-          "runtimePct": 15.057300000000005,
-          "memoryPct": 17.195600000000013,
-          "ts": 1798549081000,
-          "submissionId": 2227408612
+          "runtime": "0 ms",
+          "memory": "31.3 MB",
+          "runtimePct": 100,
+          "memoryPct": 50.035,
+          "ts": 1798615965000,
+          "submissionId": 2227969054
         }
       ]
     }
@@ -2146,6 +2178,7 @@
     "2026-12-26": 3,
     "2026-12-27": 2,
     "2026-12-28": 2,
-    "2026-12-29": 4
+    "2026-12-29": 4,
+    "2026-12-30": 1
   }
 }
