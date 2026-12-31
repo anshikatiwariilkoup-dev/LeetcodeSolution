@@ -525,6 +525,38 @@
       ],
       "title": "Find the Index of the First Occurrence in a String"
     },
+    "first-bad-version": {
+      "difficulty": "Easy",
+      "firstSolved": 1798639798000,
+      "id": "278",
+      "langs": {
+        "cpp": {
+          "file": "first-bad-version.cpp",
+          "hash": "e2b5c62989e9632453c1f6c569bcd0518312165da53785751bf423ab3809fdca",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798639798000,
+      "path": "0278-first-bad-version",
+      "slug": "first-bad-version",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "7.9 MB",
+          "memoryPct": 67.2211,
+          "runtime": "1 ms",
+          "runtimePct": 58.4026,
+          "submissionId": 2228210653,
+          "ts": 1798639798000
+        }
+      ],
+      "tags": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "title": "First Bad Version"
+    },
     "first-missing-positive": {
       "difficulty": "Hard",
       "firstSolved": 1797925062000,
@@ -2219,22 +2251,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "first-bad-version": {
-      "id": "278",
-      "title": "First Bad Version",
-      "slug": "first-bad-version",
-      "difficulty": "Easy",
+    "search-in-rotated-sorted-array": {
+      "id": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
       "tags": [
-        "Binary Search",
-        "Interactive"
+        "Array",
+        "Binary Search"
       ],
-      "path": "0278-first-bad-version",
-      "firstSolved": 1798639798000,
-      "lastSolved": 1798639798000,
+      "path": "0033-search-in-rotated-sorted-array",
+      "firstSolved": 1798712811000,
+      "lastSolved": 1798712811000,
       "langs": {
         "cpp": {
-          "hash": "e2b5c62989e9632453c1f6c569bcd0518312165da53785751bf423ab3809fdca",
-          "file": "first-bad-version.cpp",
+          "hash": "85a47f058c898405a4b8f46dd6c25a8cca6d5be19268b4b02a8e0893dd671e02",
+          "file": "search-in-rotated-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -2242,12 +2274,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "7.9 MB",
-          "runtimePct": 58.4026,
-          "memoryPct": 67.2211,
-          "ts": 1798639798000,
-          "submissionId": 2228210653
+          "runtime": "0 ms",
+          "memory": "15.3 MB",
+          "runtimePct": 100,
+          "memoryPct": 13.235999999999997,
+          "ts": 1798712811000,
+          "submissionId": 2228809840
         }
       ]
     }
@@ -2276,6 +2308,7 @@
     "2026-12-27": 2,
     "2026-12-28": 2,
     "2026-12-29": 4,
-    "2026-12-30": 4
+    "2026-12-30": 4,
+    "2026-12-31": 1
   }
 }
