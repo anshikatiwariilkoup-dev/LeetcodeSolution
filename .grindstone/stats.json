@@ -457,6 +457,38 @@
       ],
       "title": "Find All Numbers Disappeared in an Array"
     },
+    "find-first-and-last-position-of-element-in-sorted-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1798731336000,
+      "id": "34",
+      "langs": {
+        "cpp": {
+          "file": "find-first-and-last-position-of-element-in-sorted-array.cpp",
+          "hash": "3f99ffd44e50abf53a500bdfc949aec6e046d79e54a719f4fa81bebe85021dec",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798731336000,
+      "path": "0034-find-first-and-last-position-of-element-in-sorted-array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "17.6 MB",
+          "memoryPct": 12.843000000000004,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2228968371,
+          "ts": 1798731336000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Find First and Last Position of Element in Sorted Array"
+    },
     "find-pivot-index": {
       "difficulty": "Easy",
       "firstSolved": 1797352309000,
@@ -2283,22 +2315,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "find-first-and-last-position-of-element-in-sorted-array": {
-      "id": "34",
-      "title": "Find First and Last Position of Element in Sorted Array",
-      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "find-minimum-in-rotated-sorted-array": {
+      "id": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Binary Search"
       ],
-      "path": "0034-find-first-and-last-position-of-element-in-sorted-array",
-      "firstSolved": 1798731336000,
-      "lastSolved": 1798731336000,
+      "path": "0153-find-minimum-in-rotated-sorted-array",
+      "firstSolved": 1798791968000,
+      "lastSolved": 1798791968000,
       "langs": {
         "cpp": {
-          "hash": "3f99ffd44e50abf53a500bdfc949aec6e046d79e54a719f4fa81bebe85021dec",
-          "file": "find-first-and-last-position-of-element-in-sorted-array.cpp",
+          "hash": "29cc0539ce5cabc4fa34fc74d17476fefc53e11e61d4aa9ead1dccd3bc33d084",
+          "file": "find-minimum-in-rotated-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -2307,11 +2339,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "17.6 MB",
+          "memory": "14.1 MB",
           "runtimePct": 100,
-          "memoryPct": 12.843000000000004,
-          "ts": 1798731336000,
-          "submissionId": 2228968371
+          "memoryPct": 19.60180000000001,
+          "ts": 1798791968000,
+          "submissionId": 2229324169
         }
       ]
     }
@@ -2341,6 +2373,7 @@
     "2026-12-28": 2,
     "2026-12-29": 4,
     "2026-12-30": 4,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
   }
 }
