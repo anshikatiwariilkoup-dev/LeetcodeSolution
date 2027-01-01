@@ -753,6 +753,38 @@
       ],
       "title": "Isomorphic Strings"
     },
+    "koko-eating-bananas": {
+      "difficulty": "Medium",
+      "firstSolved": 1798813389000,
+      "id": "875",
+      "langs": {
+        "cpp": {
+          "file": "koko-eating-bananas.cpp",
+          "hash": "c62a8e1e8c8f10a97d42ea18b3cb282efe4be9d192505f9365d1401aa18dbee8",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798813389000,
+      "path": "0875-koko-eating-bananas",
+      "slug": "koko-eating-bananas",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "22.6 MB",
+          "memoryPct": 98.82369999999999,
+          "runtime": "7 ms",
+          "runtimePct": 69.0849,
+          "submissionId": 2229526653,
+          "ts": 1798813389000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Koko Eating Bananas"
+    },
     "linked-list-cycle": {
       "difficulty": "Easy",
       "firstSolved": 1796402167000,
@@ -2379,22 +2411,22 @@
       ],
       "title": "Valid Palindrome II"
     },
-    "koko-eating-bananas": {
-      "id": "875",
-      "title": "Koko Eating Bananas",
-      "slug": "koko-eating-bananas",
+    "capacity-to-ship-packages-within-d-days": {
+      "id": "1011",
+      "title": "Capacity To Ship Packages Within D Days",
+      "slug": "capacity-to-ship-packages-within-d-days",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Binary Search"
       ],
-      "path": "0875-koko-eating-bananas",
-      "firstSolved": 1798813389000,
-      "lastSolved": 1798813389000,
+      "path": "1011-capacity-to-ship-packages-within-d-days",
+      "firstSolved": 1798816053000,
+      "lastSolved": 1798816053000,
       "langs": {
         "cpp": {
-          "hash": "c62a8e1e8c8f10a97d42ea18b3cb282efe4be9d192505f9365d1401aa18dbee8",
-          "file": "koko-eating-bananas.cpp",
+          "hash": "2c7c6952c89bd48dd568bde15a16fabdaf746c38c1c43aa0af5278be68b955e4",
+          "file": "capacity-to-ship-packages-within-d-days.cpp",
           "label": "C++"
         }
       },
@@ -2402,12 +2434,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "7 ms",
-          "memory": "22.6 MB",
-          "runtimePct": 69.0849,
-          "memoryPct": 98.82369999999999,
-          "ts": 1798813389000,
-          "submissionId": 2229526653
+          "runtime": "8 ms",
+          "memory": "35.2 MB",
+          "runtimePct": 95.67210000000001,
+          "memoryPct": 6.95089999999999,
+          "ts": 1798816053000,
+          "submissionId": 2229559657
         }
       ]
     }
@@ -2438,6 +2470,6 @@
     "2026-12-29": 4,
     "2026-12-30": 4,
     "2026-12-31": 2,
-    "2027-01-01": 3
+    "2027-01-01": 4
   }
 }
